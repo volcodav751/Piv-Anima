@@ -22,6 +22,7 @@ GameObject:
   - component: {fileID: 7079026092030184380}
   - component: {fileID: 4499280897279619518}
   - component: {fileID: 4985779002723503577}
+  - component: {fileID: 244635669562346866}
   m_Layer: 11
   m_Name: Player
   m_TagString: Player
@@ -198,6 +199,8 @@ MonoBehaviour:
   ignoredLayers:
     serializedVersion: 2
     m_Bits: 16
+  laserDamage: 1
+  laserDamageInterval: 0.1
   laserMoveSpeedMultiplier: 0.2
   laserAimSpeedMultiplier: 0.1
 --- !u!114 &1256727383243659942
@@ -228,8 +231,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerShield
   shieldVisual: {fileID: 6624832352940547700}
   shieldAction: {fileID: 1447531191500292336, guid: 19670e82e7af96340b50ec05b4457091, type: 3}
-  shieldDuration: 3
-  manaCost: 40
+  shieldDuration: 5
+  manaCost: 60
 --- !u!114 &6636185475336809736
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -330,6 +333,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthRegeneration
   regenerationAmount: 5
   regenerationInterval: 5
+--- !u!114 &244635669562346866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577484491786970365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7520442f0049cbab2e6167d1bb23f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WizardStateController
+  bodyAnimator: {fileID: 5168241688003184782}
+  bodyRenderer: {fileID: 617301076363042550}
+  shotAnimationDuration: 0.25
+  movementThreshold: 0.05
 --- !u!1 &3522934893433423541
 GameObject:
   m_ObjectHideFlags: 0
@@ -453,7 +472,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6212603885456934417}
@@ -507,7 +526,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: -216986541, guid: b84dcd9119c0bac49938de6b95699513, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -528,7 +547,7 @@ Animator:
   m_GameObject: {fileID: 3682359386692017594}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 4c805f3900652aa4fb9c3de5dea00cda, type: 2}
+  m_Controller: {fileID: 9100000, guid: c9067e993bc1bc3419e134a982e68ba2, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

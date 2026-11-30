@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3683024824162106396}
   - component: {fileID: 7019707706159374657}
   - component: {fileID: 3036927516012432504}
+  - component: {fileID: 2164519255791065923}
   - component: {fileID: -7152762024907537411}
   m_Layer: 0
   m_Name: Bullet
@@ -30,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.5, y: 0, z: 0}
-  m_LocalScale: {x: 0.04, y: 0.04, z: 1}
+  m_LocalScale: {x: 0.1, y: 0.1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -84,12 +85,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: 4adeaf2d2b1c7417e89f026626d8264f, type: 3}
-  m_Color: {r: 1, g: 1, b: 0, a: 1}
+  m_Sprite: {fileID: 3823779049791761840, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.15, y: 0.09}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -158,6 +159,29 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &2164519255791065923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7831407585459718422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cda512cd90e4af1806b673a9add8b61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WizardVfxLoop
+  framesPerSecond: 12
+  spriteFrames:
+  - {fileID: 4788273285881550961, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: -3592427603425516980, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: -6911722625097548111, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: -8561091524294207723, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: 5581688487487959981, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: 5552949997013727384, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: 1423205041094210478, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  - {fileID: 3823779049791761840, guid: 95aac2f2978f7b54c9f459856a788035, type: 3}
+  laserFrames: []
 --- !u!114 &-7152762024907537411
 MonoBehaviour:
   m_ObjectHideFlags: 0
