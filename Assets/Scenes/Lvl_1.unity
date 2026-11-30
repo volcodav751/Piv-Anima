@@ -1324,6 +1324,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 321748314128938723, guid: 718fc1a145520cd418dbc930bd6d252b, type: 3}
   m_PrefabInstance: {fileID: 390096276}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &390096282 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6636185475336809736, guid: 718fc1a145520cd418dbc930bd6d252b, type: 3}
+  m_PrefabInstance: {fileID: 390096276}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a733807ac7a7914a9c06a308f1f0e19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Combat.Health
+--- !u!114 &390096284 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1256727383243659942, guid: 718fc1a145520cd418dbc930bd6d252b, type: 3}
+  m_PrefabInstance: {fileID: 390096276}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4748588652af2d247a8f87106f5ff52b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMana
 --- !u!1001 &400542090
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2643,10 +2665,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.24270834
+    x: 0
     y: 0
-    width: 0.30370373
-    height: 0.3037037
+    width: 1
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -2679,7 +2701,8 @@ Transform:
   m_LocalPosition: {x: 3.6, y: -1.65, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1836167099}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &680348587
@@ -8070,7 +8093,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 680348586}
     m_Modifications:
     - target: {fileID: 2560939630333237547, guid: 09009c39531b71c4092b59c25cd71a5a, type: 3}
       propertyPath: m_AnchorMax.x
@@ -8083,11 +8106,11 @@ PrefabInstance:
     - target: {fileID: 3828340012466073965, guid: 09009c39531b71c4092b59c25cd71a5a, type: 3}
       propertyPath: playerMana
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 390096284}
     - target: {fileID: 3828340012466073965, guid: 09009c39531b71c4092b59c25cd71a5a, type: 3}
       propertyPath: playerHealth
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 390096282}
     - target: {fileID: 5229087063864989131, guid: 09009c39531b71c4092b59c25cd71a5a, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -8209,6 +8232,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 09009c39531b71c4092b59c25cd71a5a, type: 3}
+--- !u!224 &1836167099 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 6533622935683924874, guid: 09009c39531b71c4092b59c25cd71a5a, type: 3}
+  m_PrefabInstance: {fileID: 1836167098}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1841768863
 GameObject:
   m_ObjectHideFlags: 0
@@ -9760,7 +9788,6 @@ SceneRoots:
   - {fileID: 892464112}
   - {fileID: 678974590}
   - {fileID: 2118930649}
-  - {fileID: 1836167098}
   - {fileID: 1085116011}
   - {fileID: 473437871}
   - {fileID: 1404321039}
