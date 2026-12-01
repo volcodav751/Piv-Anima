@@ -16,32 +16,22 @@ namespace Game.Enemies
             Idle,
             Chase,
             Attack,
-            Dead
+            Dead,
+            Retreat
         }
 
         [Header("Config")]
-        [SerializeField]
-        private RangedEnemyData data;
+        [SerializeField] private RangedEnemyData data;
 
         [Header("References")]
-        [SerializeField]
-        private EnemyWeapon weapon;
-
-        [SerializeField]
-        private Transform aimPivot;
-
-        [SerializeField]
-        private SpriteRenderer bodyRenderer;
-
-        [SerializeField]
-        private SpriteRenderer gunRenderer;
+        [SerializeField] private EnemyWeapon weapon;
+        [SerializeField] private Transform aimPivot;
+        [SerializeField] private SpriteRenderer bodyRenderer;
+        [SerializeField] private SpriteRenderer gunRenderer;
 
         [Header("Target")]
-        [SerializeField]
-        private Transform target;
-
-        [SerializeField]
-        private string playerTag = "Player";
+        [SerializeField] private Transform target;
+        [SerializeField] private string playerTag = "Player";
 
         private const float TargetSearchInterval = 0.5f;
 
@@ -49,6 +39,13 @@ namespace Game.Enemies
         private const float AimTolerance = 12f;
 
         private const float RetreatDistanceFactor = 0.6f;
+        private const float RetreatStopFactor = 0.9f;
+        private const float RetreatSpeedMultiplier = 1.25f;
+
+        private const float RetreatProbeDistance = 0.15f;
+        private const float RetreatProbeSteps = 3f;
+        private const float RetreatClearance = 0.01f;
+
         private const float LoseTargetDistanceFactor = 1.25f;
 
         private const float PatrolSpeedFactor = 0.5f;
@@ -59,6 +56,20 @@ namespace Game.Enemies
         private const float DeathDuration = 0.4f;
         private const float DeathSpinSpeed = 720f;
 
+        private const int RetreatHitBufferSize = 16;
+
+        private static readonly float[] RetreatAngles =
+        {
+            0f,
+            45f,
+            -45f,
+            90f,
+            -90f
+        };
+
+        private readonly RaycastHit2D[] retreatHits =
+            new RaycastHit2D[RetreatHitBufferSize];
+
         private Rigidbody2D rigidBody;
         private Health health;
         private EnemyPathfinder2D pathfinder;
@@ -66,8 +77,7 @@ namespace Game.Enemies
         private Collider2D[] colliders;
         private IDamageable targetHealth;
 
-        private State currentState =
-            State.Idle;
+        private State currentState = State.Idle;
 
         private Vector2 desiredVelocity;
         private Vector2 homePosition;
@@ -82,34 +92,26 @@ namespace Game.Enemies
         private int waterLayer;
         private int enemyLayer;
 
+        private int retreatSide = 1;
+
         private void Awake()
         {
-            rigidBody =
-                GetComponent<Rigidbody2D>();
+            rigidBody = GetComponent<Rigidbody2D>();
+            health = GetComponent<Health>();
+            pathfinder = GetComponent<EnemyPathfinder2D>();
 
-            health =
-                GetComponent<Health>();
-
-            pathfinder =
-                GetComponent<EnemyPathfinder2D>();
-
-            colliders =
-                GetComponentsInChildren<Collider2D>();
+            colliders = GetComponentsInChildren<Collider2D>();
 
             if (weapon == null)
             {
-                weapon =
-                    GetComponentInChildren<EnemyWeapon>();
+                weapon = GetComponentInChildren<EnemyWeapon>();
             }
 
             rigidBody.gravityScale = 0f;
             rigidBody.freezeRotation = true;
 
-            waterLayer =
-                LayerMask.NameToLayer("Water");
-
-            enemyLayer =
-                LayerMask.NameToLayer("Enemy");
+            waterLayer = LayerMask.NameToLayer("Water");
+            enemyLayer = LayerMask.NameToLayer("Enemy");
 
             if (data == null)
             {
@@ -117,22 +119,16 @@ namespace Game.Enemies
                 return;
             }
 
-            health.SetMaxHealth(
-                data.maxHealth
-            );
+            health.SetMaxHealth(data.maxHealth);
 
             if (weapon != null)
             {
-                weapon.Init(
-                    data,
-                    gameObject
-                );
+                weapon.Init(data, gameObject);
             }
 
             if (aimPivot != null)
             {
-                aimAngle =
-                    aimPivot.eulerAngles.z;
+                aimAngle = aimPivot.eulerAngles.z;
             }
         }
 
@@ -155,8 +151,7 @@ namespace Game.Enemies
 
         private void Start()
         {
-            homePosition =
-                rigidBody.position;
+            homePosition = rigidBody.position;
 
             FindTarget();
             StartPatrolWait();
@@ -178,11 +173,9 @@ namespace Game.Enemies
                     break;
 
                 case State.Chase:
-                    UpdateChase();
-                    break;
-
                 case State.Attack:
-                    UpdateAttack();
+                case State.Retreat:
+                    UpdateCombat();
                     break;
             }
         }
@@ -194,8 +187,7 @@ namespace Game.Enemies
                 return;
             }
 
-            rigidBody.linearVelocity =
-                desiredVelocity;
+            rigidBody.linearVelocity = desiredVelocity;
         }
 
         private void UpdateIdle()
@@ -203,13 +195,14 @@ namespace Game.Enemies
             if (CanDetectTarget())
             {
                 SetState(State.Chase);
+                UpdateCombat();
                 return;
             }
 
             UpdatePatrol();
         }
 
-        private void UpdateChase()
+        private void UpdateCombat()
         {
             if (!HasValidTarget())
             {
@@ -221,8 +214,7 @@ namespace Game.Enemies
                 (Vector2)target.position -
                 rigidBody.position;
 
-            float distance =
-                toTarget.magnitude;
+            float distance = toTarget.magnitude;
 
             if (distance >
                 data.detectionRadius *
@@ -232,46 +224,62 @@ namespace Game.Enemies
                 return;
             }
 
-            bool hasLineOfSight =
-                HasLineOfSight();
+            bool hasLineOfSight = HasLineOfSight();
 
             float retreatDistance =
                 data.preferredDistance *
                 RetreatDistanceFactor;
 
+            float retreatStopDistance =
+                data.preferredDistance *
+                RetreatStopFactor;
+
             if (hasLineOfSight)
             {
                 RotateAim(toTarget);
+
+                if (distance <= data.preferredDistance &&
+                    weapon != null &&
+                    IsAimedAt(toTarget))
+                {
+                    weapon.TryStartBurst();
+                }
             }
 
-            if (hasLineOfSight &&
-                distance < retreatDistance)
+            bool shouldRetreat =
+                hasLineOfSight &&
+                distance < retreatDistance;
+
+            bool continueRetreat =
+                currentState == State.Retreat &&
+                distance < retreatStopDistance;
+
+            if (shouldRetreat || continueRetreat)
             {
-                Vector2 retreatTarget =
-                    rigidBody.position -
-                    toTarget.normalized *
-                    data.preferredDistance;
+                SetState(State.Retreat);
 
                 Vector2 retreatDirection =
-                    pathfinder.GetDirection(
-                        rigidBody.position,
-                        retreatTarget
-                    );
+                    GetRetreatDirection(toTarget);
 
                 desiredVelocity =
                     retreatDirection *
-                    data.moveSpeed;
+                    data.moveSpeed *
+                    RetreatSpeedMultiplier;
 
                 return;
             }
 
             if (hasLineOfSight &&
-                distance <=
-                data.preferredDistance)
+                distance <= data.preferredDistance)
             {
                 SetState(State.Attack);
+
+                desiredVelocity = Vector2.zero;
+
                 return;
             }
+
+            SetState(State.Chase);
 
             Vector2 moveDirection =
                 pathfinder.GetDirection(
@@ -280,8 +288,7 @@ namespace Game.Enemies
                 );
 
             desiredVelocity =
-                moveDirection *
-                data.moveSpeed;
+                moveDirection * data.moveSpeed;
 
             if (!hasLineOfSight &&
                 moveDirection != Vector2.zero)
@@ -290,64 +297,144 @@ namespace Game.Enemies
             }
         }
 
-        private void UpdateAttack()
+        private Vector2 GetRetreatDirection(
+            Vector2 toTarget)
         {
-            desiredVelocity =
-                Vector2.zero;
+            Vector2 awayDirection = -toTarget.normalized;
 
-            if (!HasValidTarget())
+            if (awayDirection == Vector2.zero)
             {
-                SetState(State.Idle);
-                return;
+                float angle = aimAngle * Mathf.Deg2Rad;
+
+                awayDirection = -new Vector2(
+                    Mathf.Cos(angle),
+                    Mathf.Sin(angle)
+                );
             }
 
-            Vector2 toTarget =
-                (Vector2)target.position -
-                rigidBody.position;
+            float retreatSpeed =
+                data.moveSpeed * RetreatSpeedMultiplier;
 
-            float distance =
-                toTarget.magnitude;
+            float movementPerStep =
+                retreatSpeed * Time.fixedDeltaTime;
 
-            float retreatDistance =
-                data.preferredDistance *
-                RetreatDistanceFactor;
+            float probeDistance = Mathf.Max(
+                RetreatProbeDistance,
+                movementPerStep * RetreatProbeSteps
+            );
 
-            if (!HasLineOfSight() ||
-                distance >
-                data.preferredDistance ||
-                distance <
-                retreatDistance)
+            float minimumClearance =
+                movementPerStep + RetreatClearance;
+
+            Vector2 bestDirection = Vector2.zero;
+            float bestClearance = 0f;
+            int bestSide = retreatSide;
+
+            ContactFilter2D filter = new ContactFilter2D();
+
+            filter.useTriggers = false;
+
+            filter.SetLayerMask(
+                Physics2D.GetLayerCollisionMask(
+                    gameObject.layer
+                )
+            );
+
+            foreach (float angle in RetreatAngles)
             {
-                SetState(State.Chase);
-                return;
+                float signedAngle = angle * retreatSide;
+
+                Vector2 direction =
+                    (Vector2)(
+                        Quaternion.Euler(0f, 0f, signedAngle) *
+                        (Vector3)awayDirection
+                    );
+
+                float clearance = GetRetreatClearance(
+                    direction,
+                    probeDistance,
+                    filter
+                );
+
+                int directionSide = signedAngle == 0f
+                    ? retreatSide
+                    : signedAngle > 0f ? 1 : -1;
+
+                if (clearance >= probeDistance)
+                {
+                    retreatSide = directionSide;
+                    return direction;
+                }
+
+                if (clearance > bestClearance)
+                {
+                    bestClearance = clearance;
+                    bestDirection = direction;
+                    bestSide = directionSide;
+                }
             }
 
-            RotateAim(toTarget);
-
-            if (weapon != null &&
-                IsAimedAt(toTarget))
+            if (bestClearance >= minimumClearance)
             {
-                weapon.TryStartBurst();
+                retreatSide = bestSide;
+                return bestDirection;
             }
+
+            return Vector2.zero;
+        }
+
+        private float GetRetreatClearance(
+            Vector2 direction,
+            float distance,
+            ContactFilter2D filter)
+        {
+            int hitCount = rigidBody.Cast(
+                direction,
+                filter,
+                retreatHits,
+                distance
+            );
+
+            float clearance = distance;
+
+            for (int i = 0; i < hitCount; i++)
+            {
+                RaycastHit2D hit = retreatHits[i];
+
+                if (hit.collider == null)
+                {
+                    continue;
+                }
+
+                if (target != null &&
+                    (hit.collider.transform == target ||
+                     hit.collider.transform.IsChildOf(target)))
+                {
+                    continue;
+                }
+
+                clearance = Mathf.Min(
+                    clearance,
+                    hit.distance
+                );
+            }
+
+            return clearance;
         }
 
         private void UpdatePatrol()
         {
             if (data.patrolRadius <= 0f)
             {
-                desiredVelocity =
-                    Vector2.zero;
-
+                desiredVelocity = Vector2.zero;
                 return;
             }
 
             if (waitingAtPatrolPoint)
             {
-                desiredVelocity =
-                    Vector2.zero;
+                desiredVelocity = Vector2.zero;
 
-                if (Time.time >=
-                    patrolWaitUntil)
+                if (Time.time >= patrolWaitUntil)
                 {
                     ChoosePatrolPoint();
                 }
@@ -356,8 +443,7 @@ namespace Game.Enemies
             }
 
             Vector2 toPatrolPoint =
-                patrolPoint -
-                rigidBody.position;
+                patrolPoint - rigidBody.position;
 
             if (toPatrolPoint.magnitude <=
                 PatrolStopDistance)
@@ -372,8 +458,7 @@ namespace Game.Enemies
                     patrolPoint
                 );
 
-            if (moveDirection ==
-                Vector2.zero)
+            if (moveDirection == Vector2.zero)
             {
                 StartPatrolWait();
                 return;
@@ -399,8 +484,7 @@ namespace Game.Enemies
 
         private void StartPatrolWait()
         {
-            waitingAtPatrolPoint =
-                true;
+            waitingAtPatrolPoint = true;
 
             patrolWaitUntil =
                 Time.time +
@@ -412,26 +496,25 @@ namespace Game.Enemies
 
         private void SetState(State newState)
         {
-            if (currentState ==
-                State.Dead)
+            if (currentState == State.Dead)
             {
                 return;
             }
 
-            currentState =
-                newState;
-
-            if (newState ==
-                    State.Idle ||
-                newState ==
-                    State.Attack)
+            if (currentState == newState)
             {
-                desiredVelocity =
-                    Vector2.zero;
+                return;
             }
 
-            if (newState ==
-                State.Idle)
+            currentState = newState;
+
+            if (newState == State.Idle ||
+                newState == State.Attack)
+            {
+                desiredVelocity = Vector2.zero;
+            }
+
+            if (newState == State.Idle)
             {
                 StartPatrolWait();
             }
@@ -444,15 +527,13 @@ namespace Game.Enemies
                 return;
             }
 
-            if (Time.time <
-                nextTargetSearchTime)
+            if (Time.time < nextTargetSearchTime)
             {
                 return;
             }
 
             nextTargetSearchTime =
-                Time.time +
-                TargetSearchInterval;
+                Time.time + TargetSearchInterval;
 
             FindTarget();
         }
@@ -465,10 +546,7 @@ namespace Game.Enemies
 
                 try
                 {
-                    player =
-                        GameObject.FindWithTag(
-                            playerTag
-                        );
+                    player = GameObject.FindWithTag(playerTag);
                 }
                 catch (UnityException)
                 {
@@ -480,21 +558,18 @@ namespace Game.Enemies
                     return;
                 }
 
-                target =
-                    player.transform;
+                target = player.transform;
             }
 
             targetHealth =
-                target.GetComponentInParent
-                    <IDamageable>();
+                target.GetComponentInParent<IDamageable>();
         }
 
         private bool HasValidTarget()
         {
             return
                 target != null &&
-                target.gameObject
-                    .activeInHierarchy &&
+                target.gameObject.activeInHierarchy &&
                 (targetHealth == null ||
                  targetHealth.IsAlive);
         }
@@ -514,9 +589,8 @@ namespace Game.Enemies
                 data.detectionRadius *
                 data.detectionRadius;
 
-            return
-                difference.sqrMagnitude <=
-                detectionRadiusSquared;
+            return difference.sqrMagnitude <=
+                   detectionRadiusSquared;
         }
 
         private bool HasLineOfSight()
@@ -526,10 +600,9 @@ namespace Game.Enemies
                 return false;
             }
 
-            Vector2 origin =
-                aimPivot != null
-                    ? aimPivot.position
-                    : rigidBody.position;
+            Vector2 origin = aimPivot != null
+                ? aimPivot.position
+                : rigidBody.position;
 
             RaycastHit2D[] hits =
                 Physics2D.LinecastAll(
@@ -539,8 +612,7 @@ namespace Game.Enemies
 
             foreach (RaycastHit2D hit in hits)
             {
-                Collider2D collider =
-                    hit.collider;
+                Collider2D collider = hit.collider;
 
                 if (collider == null ||
                     collider.isTrigger)
@@ -548,24 +620,19 @@ namespace Game.Enemies
                     continue;
                 }
 
-                if (collider.transform ==
-                        transform ||
-                    collider.transform
-                        .IsChildOf(transform))
+                if (collider.transform == transform ||
+                    collider.transform.IsChildOf(transform))
                 {
                     continue;
                 }
 
-                if (collider.transform ==
-                        target ||
-                    collider.transform
-                        .IsChildOf(target))
+                if (collider.transform == target ||
+                    collider.transform.IsChildOf(target))
                 {
                     continue;
                 }
 
-                int layer =
-                    collider.gameObject.layer;
+                int layer = collider.gameObject.layer;
 
                 if (layer == waterLayer ||
                     layer == enemyLayer)
@@ -579,8 +646,7 @@ namespace Game.Enemies
             return true;
         }
 
-        private void RotateAim(
-            Vector2 direction)
+        private void RotateAim(Vector2 direction)
         {
             if (direction.sqrMagnitude <= 0f)
             {
@@ -588,73 +654,56 @@ namespace Game.Enemies
             }
 
             float targetAngle =
-                Mathf.Atan2(
-                    direction.y,
-                    direction.x
-                ) * Mathf.Rad2Deg;
+                Mathf.Atan2(direction.y, direction.x) *
+                Mathf.Rad2Deg;
 
-            aimAngle =
-                Mathf.MoveTowardsAngle(
-                    aimAngle,
-                    targetAngle,
-                    AimTurnSpeed *
-                    Time.deltaTime
-                );
+            aimAngle = Mathf.MoveTowardsAngle(
+                aimAngle,
+                targetAngle,
+                AimTurnSpeed * Time.deltaTime
+            );
 
             if (aimPivot != null)
             {
-                aimPivot.rotation =
-                    Quaternion.Euler(
-                        0f,
-                        0f,
-                        aimAngle
-                    );
+                aimPivot.rotation = Quaternion.Euler(
+                    0f,
+                    0f,
+                    aimAngle
+                );
             }
 
             bool facingLeft =
-                Mathf.Cos(
-                    aimAngle *
-                    Mathf.Deg2Rad
-                ) < 0f;
+                Mathf.Cos(aimAngle * Mathf.Deg2Rad) < 0f;
 
             if (bodyRenderer != null)
             {
-                bodyRenderer.flipX =
-                    facingLeft;
+                bodyRenderer.flipX = facingLeft;
             }
 
             if (gunRenderer != null)
             {
-                gunRenderer.flipY =
-                    facingLeft;
+                gunRenderer.flipY = facingLeft;
             }
         }
 
-        private bool IsAimedAt(
-            Vector2 direction)
+        private bool IsAimedAt(Vector2 direction)
         {
-            float angle =
-                aimAngle *
-                Mathf.Deg2Rad;
+            float angle = aimAngle * Mathf.Deg2Rad;
 
-            Vector2 aimDirection =
-                new Vector2(
-                    Mathf.Cos(angle),
-                    Mathf.Sin(angle)
-                );
+            Vector2 aimDirection = new Vector2(
+                Mathf.Cos(angle),
+                Mathf.Sin(angle)
+            );
 
-            return
-                Vector2.Angle(
-                    aimDirection,
-                    direction
-                ) <= AimTolerance;
+            return Vector2.Angle(
+                aimDirection,
+                direction
+            ) <= AimTolerance;
         }
 
-        private void OnDamaged(
-            DamageInfo damage)
+        private void OnDamaged(DamageInfo damage)
         {
-            if (currentState ==
-                    State.Idle &&
+            if (currentState == State.Idle &&
                 HasValidTarget())
             {
                 SetState(State.Chase);
@@ -663,67 +712,49 @@ namespace Game.Enemies
 
         private void OnDied()
         {
-            currentState =
-                State.Dead;
+            currentState = State.Dead;
 
             if (weapon != null)
             {
                 weapon.StopFiring();
             }
 
-            desiredVelocity =
-                Vector2.zero;
+            desiredVelocity = Vector2.zero;
+            rigidBody.linearVelocity = Vector2.zero;
+            rigidBody.simulated = false;
 
-            rigidBody.linearVelocity =
-                Vector2.zero;
-
-            rigidBody.simulated =
-                false;
-
-            foreach (
-                Collider2D collider
-                in colliders)
+            foreach (Collider2D collider in colliders)
             {
                 if (collider != null)
                 {
-                    collider.enabled =
-                        false;
+                    collider.enabled = false;
                 }
             }
 
-            StartCoroutine(
-                DeathRoutine()
-            );
+            StartCoroutine(DeathRoutine());
         }
 
         private IEnumerator DeathRoutine()
         {
-            Vector3 startScale =
-                transform.localScale;
+            Vector3 startScale = transform.localScale;
 
             float elapsedTime = 0f;
 
-            while (elapsedTime <
-                   DeathDuration)
+            while (elapsedTime < DeathDuration)
             {
-                elapsedTime +=
-                    Time.deltaTime;
+                elapsedTime += Time.deltaTime;
 
-                float progress =
-                    Mathf.Clamp01(
-                        elapsedTime /
-                        DeathDuration
-                    );
+                float progress = Mathf.Clamp01(
+                    elapsedTime / DeathDuration
+                );
 
                 transform.localScale =
-                    startScale *
-                    (1f - progress);
+                    startScale * (1f - progress);
 
                 transform.Rotate(
                     0f,
                     0f,
-                    DeathSpinSpeed *
-                    Time.deltaTime
+                    DeathSpinSpeed * Time.deltaTime
                 );
 
                 yield return null;
