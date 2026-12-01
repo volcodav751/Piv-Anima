@@ -1,0 +1,1679 @@
+fileFormatVersion: 2
+guid: 5b7b0a6ab2a8d394fb01b0e6d252cc7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1671596156422421869
+    second: SettingLogo_0
+  - first:
+      213: 5823148847930331573
+    second: SettingLogo_1
+  - first:
+      213: -2921741588031772243
+    second: SettingLogo_2
+  - first:
+      213: 8739463456267408485
+    second: SettingLogo_3
+  - first:
+      213: -222652990865673053
+    second: SettingLogo_4
+  - first:
+      213: -7816243881198400768
+    second: SettingLogo_5
+  - first:
+      213: 8202481467216283084
+    second: SettingLogo_6
+  - first:
+      213: 1205186365920295862
+    second: SettingLogo_7
+  - first:
+      213: 3546249754438032071
+    second: SettingLogo_8
+  - first:
+      213: 3957159620006758331
+    second: SettingLogo_9
+  - first:
+      213: -5049114639964946889
+    second: SettingLogo_10
+  - first:
+      213: 6968329831950539181
+    second: SettingLogo_11
+  - first:
+      213: 2801730658143598770
+    second: SettingLogo_12
+  - first:
+      213: 1172933279578056219
+    second: SettingLogo_13
+  - first:
+      213: -7133838525467074444
+    second: SettingLogo_14
+  - first:
+      213: -4693905170607011311
+    second: SettingLogo_15
+  - first:
+      213: 7274970692295608686
+    second: SettingLogo_16
+  - first:
+      213: 1253060317485347459
+    second: SettingLogo_17
+  - first:
+      213: -8757393506397012715
+    second: SettingLogo_18
+  - first:
+      213: 8326702376368737747
+    second: SettingLogo_19
+  - first:
+      213: 4473055949320390725
+    second: SettingLogo_20
+  - first:
+      213: 8173440918823283519
+    second: SettingLogo_21
+  - first:
+      213: -799342915998486637
+    second: SettingLogo_22
+  - first:
+      213: -7092261244029815454
+    second: SettingLogo_23
+  - first:
+      213: -4492433030303522162
+    second: SettingLogo_24
+  - first:
+      213: -3640431045869031273
+    second: SettingLogo_25
+  - first:
+      213: -8336761179503787909
+    second: SettingLogo_26
+  - first:
+      213: 3133732344827752551
+    second: SettingLogo_27
+  - first:
+      213: -2924399234901251452
+    second: SettingLogo_28
+  - first:
+      213: 4776252380273979926
+    second: SettingLogo_29
+  - first:
+      213: 6672091234913737294
+    second: SettingLogo_30
+  - first:
+      213: 814366560888046732
+    second: SettingLogo_31
+  - first:
+      213: 3526573642462621736
+    second: SettingLogo_32
+  - first:
+      213: 1948340065604303498
+    second: SettingLogo_33
+  - first:
+      213: 1940320341201029353
+    second: SettingLogo_34
+  - first:
+      213: 3251936025281074614
+    second: SettingLogo_35
+  - first:
+      213: 7966471279491032446
+    second: SettingLogo_36
+  - first:
+      213: 7897660088967283870
+    second: SettingLogo_37
+  - first:
+      213: -5435443119811171130
+    second: SettingLogo_38
+  - first:
+      213: 1683337705692430806
+    second: SettingLogo_39
+  - first:
+      213: -4841928187094768501
+    second: SettingLogo_40
+  - first:
+      213: -7277293177903642942
+    second: SettingLogo_41
+  - first:
+      213: 1409761521103277843
+    second: SettingLogo_42
+  - first:
+      213: 7972385465486971865
+    second: SettingLogo_43
+  - first:
+      213: -5581011472787501545
+    second: SettingLogo_44
+  - first:
+      213: -7597543117781242515
+    second: SettingLogo_45
+  - first:
+      213: -1815039553690098484
+    second: SettingLogo_46
+  - first:
+      213: 221288746964476031
+    second: SettingLogo_47
+  - first:
+      213: 6650958740109083408
+    second: SettingLogo_48
+  - first:
+      213: -5505759227415152127
+    second: SettingLogo_49
+  - first:
+      213: -349184732485805952
+    second: SettingLogo_50
+  - first:
+      213: -4910974505026851293
+    second: SettingLogo_51
+  - first:
+      213: -1603958261012459006
+    second: SettingLogo_52
+  - first:
+      213: -9004529158948218278
+    second: SettingLogo_53
+  - first:
+      213: 2346318173384524870
+    second: SettingLogo_54
+  - first:
+      213: -2910524280563252432
+    second: SettingLogo_55
+  - first:
+      213: 8236518729140783343
+    second: SettingLogo_56
+  - first:
+      213: 5415718903956037428
+    second: SettingLogo_57
+  - first:
+      213: 6085520921175581322
+    second: SettingLogo_58
+  - first:
+      213: -8446016799022240757
+    second: SettingLogo_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SettingLogo_0
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 576
+        width: 57
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d777709d3b23710800000000000000
+      internalID: 1671596156422421869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_1
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 528
+        width: 108
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1dc1b560bffc050800000000000000
+      internalID: 5823148847930331573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_2
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 530
+        width: 79
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da961e77183e377d0800000000000000
+      internalID: -2921741588031772243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_3
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 610
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5649356b5bfc84970800000000000000
+      internalID: 8739463456267408485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_4
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 586
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4f543d84af8ecf0800000000000000
+      internalID: -222652990865673053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_5
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 532
+        width: 75
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b495f2a9f178390800000000000000
+      internalID: -7816243881198400768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_6
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 530
+        width: 100
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5c6229f6115d170800000000000000
+      internalID: 8202481467216283084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_7
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 530
+        width: 54
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbb2dc4d9ea9b010800000000000000
+      internalID: 1205186365920295862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_8
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 552
+        width: 90
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca5812ec5fc63130800000000000000
+      internalID: 3546249754438032071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_9
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 600
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7c50e55b7aae630800000000000000
+      internalID: 3957159620006758331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_10
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 585
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e3aae7cf0fde9b0800000000000000
+      internalID: -5049114639964946889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_11
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 522
+        width: 106
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da95b27ff0b74b060800000000000000
+      internalID: 6968329831950539181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_12
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 554
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b878fa703fb1e620800000000000000
+      internalID: 2801730658143598770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_13
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 562
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16eb727a98174010800000000000000
+      internalID: 1172933279578056219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_14
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 572
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470e98468a38ffc90800000000000000
+      internalID: -7133838525467074444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_15
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 546
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a8990ed16ebdeb0800000000000000
+      internalID: -4693905170607011311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_16
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 578
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6948a9dc43e5f460800000000000000
+      internalID: 7274970692295608686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_17
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 562
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3823ad148b3c36110800000000000000
+      internalID: 1253060317485347459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_18
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 551
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51db4ec210d777680800000000000000
+      internalID: -8757393506397012715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_19
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 564
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd0cddc1b36e8370800000000000000
+      internalID: 8326702376368737747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_20
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 579
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54880b7cfac731e30800000000000000
+      internalID: 4473055949320390725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_21
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 522
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3baa1ff535ed6170800000000000000
+      internalID: 8173440918823283519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_22
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 576
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f6f2e5ad928e4f0800000000000000
+      internalID: -799342915998486637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_23
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 529
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265355799f9339d90800000000000000
+      internalID: -7092261244029815454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_24
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 554
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82e68bf5fba7a1c0800000000000000
+      internalID: -4492433030303522162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_25
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 538
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7903ca960479a7dc0800000000000000
+      internalID: -3640431045869031273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_26
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 561
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70096690efdd4c80800000000000000
+      internalID: -8336761179503787909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_27
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 556
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7603c92e6f04d7b20800000000000000
+      internalID: 3133732344827752551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_28
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 546
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a6946d3627a67d0800000000000000
+      internalID: -2924399234901251452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_29
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 556
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61238d3fb38a84240800000000000000
+      internalID: 4776252380273979926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_30
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 554
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ad70eb0a7089c50800000000000000
+      internalID: 6672091234913737294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_31
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 538
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8440ba82163d4b00800000000000000
+      internalID: 814366560888046732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_32
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 538
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8207d311b08e0f030800000000000000
+      internalID: 3526573642462621736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_33
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 559
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a710887f4e90b10800000000000000
+      internalID: 1948340065604303498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_34
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 526
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e880cfe1176dea10800000000000000
+      internalID: 1940320341201029353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_35
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 122
+        width: 554
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b59c23e592312d20800000000000000
+      internalID: 3251936025281074614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_36
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 546
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e752a67ab679e8e60800000000000000
+      internalID: 7966471279491032446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_37
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 369
+        width: 174
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94ccafd1002a9d60800000000000000
+      internalID: 7897660088967283870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_38
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 526
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc60ded74d6194b0800000000000000
+      internalID: -5435443119811171130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_39
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 522
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d181d089ba6c5710800000000000000
+      internalID: 1683337705692430806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_40
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84e34ca7f30eccb0800000000000000
+      internalID: -4841928187094768501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_41
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 530
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c60ea4596cd10b90800000000000000
+      internalID: -7277293177903642942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_42
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 18
+        width: 1025
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f006b52aa709310800000000000000
+      internalID: 1409761521103277843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_43
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 496
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d396d2675a93ae60800000000000000
+      internalID: 7972385465486971865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_44
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 463
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e0f1d82a34c82b0800000000000000
+      internalID: -5581011472787501545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_45
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 441
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d6fe2b9ca109690800000000000000
+      internalID: -7597543117781242515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_46
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 295
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4a405742fafc6e0800000000000000
+      internalID: -1815039553690098484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_47
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 289
+        width: 49
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70eb9361fc221300800000000000000
+      internalID: 221288746964476031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_48
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 311
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0134bff5cb3fc4c50800000000000000
+      internalID: 6650958740109083408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_49
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 289
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a3717472d9793b0800000000000000
+      internalID: -5505759227415152127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_50
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 293
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088913bf552772bf0800000000000000
+      internalID: -349184732485805952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_51
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 278
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eefd605b6b8dbb0800000000000000
+      internalID: -4910974505026851293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_52
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 216
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2029cc1b5789db9e0800000000000000
+      internalID: -1603958261012459006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_53
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 218
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a9e3f107c790380800000000000000
+      internalID: -9004529158948218278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_54
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 181
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644c0a682fbcf8020800000000000000
+      internalID: 2346318173384524870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_55
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 162
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033c0e2669dbb97d0800000000000000
+      internalID: -2910524280563252432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_56
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 167
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8c94c252efd4270800000000000000
+      internalID: 8236518729140783343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_57
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 167
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fdaa146af782b40800000000000000
+      internalID: 5415718903956037428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_58
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 101
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82e0eb090d147450800000000000000
+      internalID: 6085520921175581322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingLogo_59
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 65
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c2c4f5878b9ca80800000000000000
+      internalID: -8446016799022240757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SettingLogo_0: 1671596156422421869
+      SettingLogo_1: 5823148847930331573
+      SettingLogo_10: -5049114639964946889
+      SettingLogo_11: 6968329831950539181
+      SettingLogo_12: 2801730658143598770
+      SettingLogo_13: 1172933279578056219
+      SettingLogo_14: -7133838525467074444
+      SettingLogo_15: -4693905170607011311
+      SettingLogo_16: 7274970692295608686
+      SettingLogo_17: 1253060317485347459
+      SettingLogo_18: -8757393506397012715
+      SettingLogo_19: 8326702376368737747
+      SettingLogo_2: -2921741588031772243
+      SettingLogo_20: 4473055949320390725
+      SettingLogo_21: 8173440918823283519
+      SettingLogo_22: -799342915998486637
+      SettingLogo_23: -7092261244029815454
+      SettingLogo_24: -4492433030303522162
+      SettingLogo_25: -3640431045869031273
+      SettingLogo_26: -8336761179503787909
+      SettingLogo_27: 3133732344827752551
+      SettingLogo_28: -2924399234901251452
+      SettingLogo_29: 4776252380273979926
+      SettingLogo_3: 8739463456267408485
+      SettingLogo_30: 6672091234913737294
+      SettingLogo_31: 814366560888046732
+      SettingLogo_32: 3526573642462621736
+      SettingLogo_33: 1948340065604303498
+      SettingLogo_34: 1940320341201029353
+      SettingLogo_35: 3251936025281074614
+      SettingLogo_36: 7966471279491032446
+      SettingLogo_37: 7897660088967283870
+      SettingLogo_38: -5435443119811171130
+      SettingLogo_39: 1683337705692430806
+      SettingLogo_4: -222652990865673053
+      SettingLogo_40: -4841928187094768501
+      SettingLogo_41: -7277293177903642942
+      SettingLogo_42: 1409761521103277843
+      SettingLogo_43: 7972385465486971865
+      SettingLogo_44: -5581011472787501545
+      SettingLogo_45: -7597543117781242515
+      SettingLogo_46: -1815039553690098484
+      SettingLogo_47: 221288746964476031
+      SettingLogo_48: 6650958740109083408
+      SettingLogo_49: -5505759227415152127
+      SettingLogo_5: -7816243881198400768
+      SettingLogo_50: -349184732485805952
+      SettingLogo_51: -4910974505026851293
+      SettingLogo_52: -1603958261012459006
+      SettingLogo_53: -9004529158948218278
+      SettingLogo_54: 2346318173384524870
+      SettingLogo_55: -2910524280563252432
+      SettingLogo_56: 8236518729140783343
+      SettingLogo_57: 5415718903956037428
+      SettingLogo_58: 6085520921175581322
+      SettingLogo_59: -8446016799022240757
+      SettingLogo_6: 8202481467216283084
+      SettingLogo_7: 1205186365920295862
+      SettingLogo_8: 3546249754438032071
+      SettingLogo_9: 3957159620006758331
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
