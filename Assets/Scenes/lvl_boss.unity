@@ -13519,6 +13519,10 @@ PrefabInstance:
       propertyPath: areaMin
       value: 
       objectReference: {fileID: 617925759}
+    - target: {fileID: 7188847023504495051, guid: 7f315873bfefe2f4da29f62c992dcb9b, type: 3}
+      propertyPath: flyingSpeed
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7558910278579434008, guid: 7f315873bfefe2f4da29f62c992dcb9b, type: 3}
       propertyPath: m_Enabled
       value: 1
