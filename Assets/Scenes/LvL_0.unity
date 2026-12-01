@@ -4997,10 +4997,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.22083335
-    y: 0
-    width: 0.3064815
-    height: 0.30648148
+    x: 0
+    y: 0.15686275
+    width: 1
+    height: 0.6872702
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -8678,6 +8678,10 @@ PrefabInstance:
     - target: {fileID: 577484491786970365, guid: 718fc1a145520cd418dbc930bd6d252b, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 1129492128013034613, guid: 718fc1a145520cd418dbc930bd6d252b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

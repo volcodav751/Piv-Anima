@@ -8850,9 +8850,9 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
-    y: 0
+    y: 0.15686275
     width: 1
-    height: 1
+    height: 0.6872702
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -13875,7 +13875,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1108075358}
   - component: {fileID: 1108075357}
-  m_Layer: 0
+  m_Layer: 4
   m_Name: Pool
   m_TagString: Untagged
   m_Icon: {fileID: 0}

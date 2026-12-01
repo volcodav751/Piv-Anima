@@ -29,7 +29,7 @@ public class PlayerShield : MonoBehaviour
     private PlayerDash playerDash;
     private Health health;
     private KnockbackReceiver knockbackReceiver;
-
+    
     private Coroutine shieldRoutine;
 
     private bool isShieldActive;
@@ -108,6 +108,11 @@ public class PlayerShield : MonoBehaviour
 
     private void TryActivateShield()
     {
+        if (playerDash != null &&
+            playerDash.IsDashing)
+        {
+            return;
+        }
         if (isShieldActive)
         {
             return;

@@ -28,6 +28,7 @@ public class PlayerDash : MonoBehaviour
     private bool isDashing;
     private bool dashEnabled = true;
     private float nextDashTime;
+    private PlayerShield playerShield;
     private KnockbackReceiver knockbackReceiver;
 
     private Coroutine dashRoutine;
@@ -45,6 +46,9 @@ public class PlayerDash : MonoBehaviour
 
         knockbackReceiver =
             GetComponent<KnockbackReceiver>();
+        
+        playerShield =
+            GetComponent<PlayerShield>();
     }
 
     private void OnEnable()
@@ -81,6 +85,11 @@ public class PlayerDash : MonoBehaviour
 
     private void TryDash()
     {
+        if (playerShield != null &&
+            playerShield.IsShieldActive)
+        {
+            return;
+        }
         if (knockbackReceiver != null &&
             knockbackReceiver.IsKnockedBack)
         {
