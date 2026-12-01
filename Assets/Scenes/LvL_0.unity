@@ -4678,9 +4678,29 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3607150200309889807, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_Size.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3607150200309889807, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_Size.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3607150200309889807, guid: 825fa0418dee742429b415cab9e35671, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1859614857117621690, guid: 4866344c91596d14194adbea248abc7f, type: 3}
+      objectReference: {fileID: -2292662637445968930, guid: f6a49372955e47b48b26e93a8fd412c6, type: 3}
+    - target: {fileID: 4922892075690276232, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4922892075690276232, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4922892075690276232, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.344
+      objectReference: {fileID: 0}
     - target: {fileID: 7036933062000567757, guid: 825fa0418dee742429b415cab9e35671, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.8944857
@@ -7915,10 +7935,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
+    x: 0.23020835
     y: 0
-    width: 1
-    height: 1
+    width: 0.30555558
+    height: 0.30555555
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -12592,9 +12612,25 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3607150200309889807, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_Size.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3607150200309889807, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_Size.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3607150200309889807, guid: 825fa0418dee742429b415cab9e35671, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1859614857117621690, guid: 4866344c91596d14194adbea248abc7f, type: 3}
+      objectReference: {fileID: 6804807191054158518, guid: 4a181954919b78b4484806ae145a5373, type: 3}
+    - target: {fileID: 4922892075690276232, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4922892075690276232, guid: 825fa0418dee742429b415cab9e35671, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7036933062000567757, guid: 825fa0418dee742429b415cab9e35671, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.423399
