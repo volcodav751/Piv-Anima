@@ -17,8 +17,12 @@ public class BossController : MonoBehaviour
     [Tooltip("Шари перешкод: Default, Water та окремі шари стін, якщо є.")]
     [SerializeField] private LayerMask obstacleMask = 17;
     public bool IsPhaseTwo { get; private set; }
+    public event System.Action ShotFired;
+    public float ShotCountdown => shootTimer;
+    public bool CanAnimateActions => CanAct();
 
     private BossShockwaveAttack shockwave;
+    private BossSpriteAnimation spriteAnimation;
     private readonly List<RaycastHit2D> movementHits = new List<RaycastHit2D>();
 
     [Header("Стрільба")]
@@ -41,6 +45,7 @@ public class BossController : MonoBehaviour
         health = GetComponent<Health>();
         laser = GetComponent<BossLaserAttack>();
         shockwave = GetComponent<BossShockwaveAttack>();
+        spriteAnimation = GetComponent<BossSpriteAnimation>();
         if (shockwave == null) shockwave = gameObject.AddComponent<BossShockwaveAttack>();
         // Kinematic movement is clipped explicitly against scenery in phase one.
         rb.bodyType = RigidbodyType2D.Kinematic;
@@ -94,6 +99,14 @@ public class BossController : MonoBehaviour
             if (laser != null) laser.ResetAttack();
             shockwave.ResetAttack();
             ChooseMoveTarget();
+            if (spriteAnimation != null && spriteAnimation.isActiveAndEnabled)
+                spriteAnimation.BeginTransformation();
+        }
+
+        if (spriteAnimation != null && spriteAnimation.isActiveAndEnabled && spriteAnimation.IsTransitioning)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
         }
 
         if (IsPhaseTwo && shockwave.isActiveAndEnabled)
@@ -143,7 +156,10 @@ public class BossController : MonoBehaviour
             laser.isActiveAndEnabled &&
             laser.IsBusy;
 
-        if (!CanAct() || laserBusy || (shockwave.isActiveAndEnabled && shockwave.IsBusy))
+        bool transforming = spriteAnimation != null &&
+            spriteAnimation.isActiveAndEnabled && spriteAnimation.IsTransitioning;
+
+        if (!CanAct() || transforming || laserBusy || (shockwave.isActiveAndEnabled && shockwave.IsBusy))
         {
             rb.linearVelocity = Vector2.zero;
             return;
@@ -244,6 +260,7 @@ public class BossController : MonoBehaviour
         );
 
         projectile.Initialize(direction, gameObject);
+        ShotFired?.Invoke();
     }
 
     private void OnDeath()
