@@ -1,0 +1,1263 @@
+fileFormatVersion: 2
+guid: 6b5bf1ed1c4f6bf43b6ec3e84a2e9eeb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3557740384620766335
+    second: VictoryDescription_0
+  - first:
+      213: -5258860662051635938
+    second: VictoryDescription_1
+  - first:
+      213: -2995678518403514282
+    second: VictoryDescription_2
+  - first:
+      213: 7318330832333734040
+    second: VictoryDescription_3
+  - first:
+      213: -6316198919526499041
+    second: VictoryDescription_4
+  - first:
+      213: 7819227055599463731
+    second: VictoryDescription_5
+  - first:
+      213: 8897711072139435908
+    second: VictoryDescription_6
+  - first:
+      213: 2594636449196129273
+    second: VictoryDescription_7
+  - first:
+      213: -7741878529486131667
+    second: VictoryDescription_8
+  - first:
+      213: -4618038775772102122
+    second: VictoryDescription_9
+  - first:
+      213: -7160024397979554449
+    second: VictoryDescription_10
+  - first:
+      213: -8254729839947946716
+    second: VictoryDescription_11
+  - first:
+      213: -2878192972819724267
+    second: VictoryDescription_12
+  - first:
+      213: 1738716130017845474
+    second: VictoryDescription_13
+  - first:
+      213: -3425769217348679478
+    second: VictoryDescription_14
+  - first:
+      213: 2411801739531917117
+    second: VictoryDescription_15
+  - first:
+      213: 2168911840441856839
+    second: VictoryDescription_16
+  - first:
+      213: 1046997983575755857
+    second: VictoryDescription_17
+  - first:
+      213: 4619038762475416175
+    second: VictoryDescription_18
+  - first:
+      213: -2494167606524935038
+    second: VictoryDescription_19
+  - first:
+      213: 3083025200164051906
+    second: VictoryDescription_20
+  - first:
+      213: 4222014691241877925
+    second: VictoryDescription_21
+  - first:
+      213: -3236463839188467694
+    second: VictoryDescription_22
+  - first:
+      213: 8099892325664315077
+    second: VictoryDescription_23
+  - first:
+      213: -4304383308470688941
+    second: VictoryDescription_24
+  - first:
+      213: -2371560246797666448
+    second: VictoryDescription_25
+  - first:
+      213: -4190086760386570765
+    second: VictoryDescription_26
+  - first:
+      213: 1381688572799986779
+    second: VictoryDescription_27
+  - first:
+      213: -1132019356455516735
+    second: VictoryDescription_28
+  - first:
+      213: -4733140455219966332
+    second: VictoryDescription_29
+  - first:
+      213: -7768671540696593194
+    second: VictoryDescription_30
+  - first:
+      213: 1709871441900822994
+    second: VictoryDescription_31
+  - first:
+      213: -2453466659083764561
+    second: VictoryDescription_32
+  - first:
+      213: -6163176008736676777
+    second: VictoryDescription_33
+  - first:
+      213: -336506861931174773
+    second: VictoryDescription_34
+  - first:
+      213: 3237806427090380289
+    second: VictoryDescription_35
+  - first:
+      213: 3695285766503686198
+    second: VictoryDescription_36
+  - first:
+      213: -6462944657847796902
+    second: VictoryDescription_37
+  - first:
+      213: 426229576246436836
+    second: VictoryDescription_38
+  - first:
+      213: -3986953153319424326
+    second: VictoryDescription_39
+  - first:
+      213: -2178506383835330181
+    second: VictoryDescription_40
+  - first:
+      213: 6487955940196727789
+    second: VictoryDescription_41
+  - first:
+      213: 5720292120325840425
+    second: VictoryDescription_42
+  - first:
+      213: -2048371053461543684
+    second: VictoryDescription_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VictoryDescription_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1139
+        height: 666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b1e9b48fd50aec0800000000000000
+      internalID: -3557740384620766335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 584
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1df22b2716c407b0800000000000000
+      internalID: -5258860662051635938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 584
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6504a4162463d66d0800000000000000
+      internalID: -2995678518403514282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_3
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 23
+        width: 1009
+        height: 617
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8908a0a2e1fef8560800000000000000
+      internalID: 7318330832333734040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 500
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dbaee1c8a5858a0800000000000000
+      internalID: -6316198919526499041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_5
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 492
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d212b3499738c60800000000000000
+      internalID: 7819227055599463731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_6
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 478
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f5ee8f3150b7b70800000000000000
+      internalID: 8897711072139435908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_7
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 482
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbbd938a10020420800000000000000
+      internalID: 2594636449196129273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_8
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 472
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e61c3ee725f8490800000000000000
+      internalID: -7741878529486131667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_9
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 448
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612cf1b633e69efb0800000000000000
+      internalID: -4618038775772102122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_10
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 453
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d6c47debb72ac90800000000000000
+      internalID: -7160024397979554449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_11
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 445
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425e51d22fe417d80800000000000000
+      internalID: -8254729839947946716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_12
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 449
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5180e049dba9e08d0800000000000000
+      internalID: -2878192972819724267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_13
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 447
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0a4feab19212810800000000000000
+      internalID: 1738716130017845474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_14
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 240
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8c67d1c093570d0800000000000000
+      internalID: -3425769217348679478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_15
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 246
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37187167e0787120800000000000000
+      internalID: 2411801739531917117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_16
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 248
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743fca6d3d5891e10800000000000000
+      internalID: 2168911840441856839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_17
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 216
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c459b6e1fa78e00800000000000000
+      internalID: 1046997983575755857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_18
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 184
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a6b11284f1a1040800000000000000
+      internalID: 4619038762475416175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_19
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 184
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2848bcac6cfe26dd0800000000000000
+      internalID: -2494167606524935038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_20
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 176
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb1b51c51b19ca20800000000000000
+      internalID: 3083025200164051906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_21
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1e3f31efb979a30800000000000000
+      internalID: 4222014691241877925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_22
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 182
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21046c82945c513d0800000000000000
+      internalID: -3236463839188467694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_23
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 176
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c65226b729986070800000000000000
+      internalID: 8099892325664315077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_24
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 182
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353eb71cf22c344c0800000000000000
+      internalID: -4304383308470688941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_25
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 164
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077ff264586861fd0800000000000000
+      internalID: -2371560246797666448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_26
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 178
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5571d9a42d9d5c0800000000000000
+      internalID: -4190086760386570765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_27
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 165
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ca5fbbf6ebc2310800000000000000
+      internalID: 1381688572799986779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_28
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 161
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c54a9b94624a40f0800000000000000
+      internalID: -1132019356455516735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_29
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 164
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e459e45d1805eb0800000000000000
+      internalID: -4733140455219966332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_30
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 166
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcc718d462203490800000000000000
+      internalID: -7768671540696593194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_31
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 168
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d16512640faab710800000000000000
+      internalID: 1709871441900822994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_32
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 166
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac3c05921983fdd0800000000000000
+      internalID: -2453466659083764561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_33
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 166
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7546a0fe210087aa0800000000000000
+      internalID: -6163176008736676777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_34
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 160
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b846c1ebacc745bf0800000000000000
+      internalID: -336506861931174773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_35
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 162
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106e2327acffeec20800000000000000
+      internalID: 3237806427090380289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_36
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 156
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630620083da484330800000000000000
+      internalID: 3695285766503686198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_37
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 146
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b39f963120f46a0800000000000000
+      internalID: -6462944657847796902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_38
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 146
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e32fe49a854ae500800000000000000
+      internalID: 426229576246436836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_39
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 144
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abea5481b3f7ba8c0800000000000000
+      internalID: -3986953153319424326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_40
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 139
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7903927cf364c1e0800000000000000
+      internalID: -2178506383835330181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_41
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debbfcd8d89d90a50800000000000000
+      internalID: 6487955940196727789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_42
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 146
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92edc73406f826f40800000000000000
+      internalID: 5720292120325840425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoryDescription_43
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 145
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf46b3e2169b293e0800000000000000
+      internalID: -2048371053461543684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VictoryDescription_0: -3557740384620766335
+      VictoryDescription_1: -5258860662051635938
+      VictoryDescription_10: -7160024397979554449
+      VictoryDescription_11: -8254729839947946716
+      VictoryDescription_12: -2878192972819724267
+      VictoryDescription_13: 1738716130017845474
+      VictoryDescription_14: -3425769217348679478
+      VictoryDescription_15: 2411801739531917117
+      VictoryDescription_16: 2168911840441856839
+      VictoryDescription_17: 1046997983575755857
+      VictoryDescription_18: 4619038762475416175
+      VictoryDescription_19: -2494167606524935038
+      VictoryDescription_2: -2995678518403514282
+      VictoryDescription_20: 3083025200164051906
+      VictoryDescription_21: 4222014691241877925
+      VictoryDescription_22: -3236463839188467694
+      VictoryDescription_23: 8099892325664315077
+      VictoryDescription_24: -4304383308470688941
+      VictoryDescription_25: -2371560246797666448
+      VictoryDescription_26: -4190086760386570765
+      VictoryDescription_27: 1381688572799986779
+      VictoryDescription_28: -1132019356455516735
+      VictoryDescription_29: -4733140455219966332
+      VictoryDescription_3: 7318330832333734040
+      VictoryDescription_30: -7768671540696593194
+      VictoryDescription_31: 1709871441900822994
+      VictoryDescription_32: -2453466659083764561
+      VictoryDescription_33: -6163176008736676777
+      VictoryDescription_34: -336506861931174773
+      VictoryDescription_35: 3237806427090380289
+      VictoryDescription_36: 3695285766503686198
+      VictoryDescription_37: -6462944657847796902
+      VictoryDescription_38: 426229576246436836
+      VictoryDescription_39: -3986953153319424326
+      VictoryDescription_4: -6316198919526499041
+      VictoryDescription_40: -2178506383835330181
+      VictoryDescription_41: 6487955940196727789
+      VictoryDescription_42: 5720292120325840425
+      VictoryDescription_43: -2048371053461543684
+      VictoryDescription_5: 7819227055599463731
+      VictoryDescription_6: 8897711072139435908
+      VictoryDescription_7: 2594636449196129273
+      VictoryDescription_8: -7741878529486131667
+      VictoryDescription_9: -4618038775772102122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

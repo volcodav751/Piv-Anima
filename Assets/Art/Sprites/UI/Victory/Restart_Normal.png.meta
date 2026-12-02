@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: 93cbce647d724d642ac3472962f06cc2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5782774271363700459
+    second: Restart_Normal_0
+  - first:
+      213: -3142276154772996284
+    second: Restart_Normal_1
+  - first:
+      213: 8386553194730747746
+    second: Restart_Normal_2
+  - first:
+      213: 2117123650229136954
+    second: Restart_Normal_3
+  - first:
+      213: -228160322389546168
+    second: Restart_Normal_4
+  - first:
+      213: -6505835050434952276
+    second: Restart_Normal_5
+  - first:
+      213: 3514642890515754403
+    second: Restart_Normal_6
+  - first:
+      213: -6376793407658787727
+    second: Restart_Normal_7
+  - first:
+      213: -3093309770118162238
+    second: Restart_Normal_8
+  - first:
+      213: -2656938352106269428
+    second: Restart_Normal_9
+  - first:
+      213: -6668924948333466587
+    second: Restart_Normal_10
+  - first:
+      213: -2473983807029720841
+    second: Restart_Normal_11
+  - first:
+      213: 8746610314500816067
+    second: Restart_Normal_12
+  - first:
+      213: 2664677773127429542
+    second: Restart_Normal_13
+  - first:
+      213: 7590411765707376863
+    second: Restart_Normal_14
+  - first:
+      213: 2437412308517385901
+    second: Restart_Normal_15
+  - first:
+      213: 8167707877811736903
+    second: Restart_Normal_16
+  - first:
+      213: -8464531311399960336
+    second: Restart_Normal_17
+  - first:
+      213: 6085128294326590245
+    second: Restart_Normal_18
+  - first:
+      213: -5887482953960302197
+    second: Restart_Normal_19
+  - first:
+      213: 3174051886791179935
+    second: Restart_Normal_20
+  - first:
+      213: -8162508198586633188
+    second: Restart_Normal_21
+  - first:
+      213: -8320410418301196958
+    second: Restart_Normal_22
+  - first:
+      213: 5017478402742402732
+    second: Restart_Normal_23
+  - first:
+      213: 6433612466026468012
+    second: Restart_Normal_24
+  - first:
+      213: -2889022699607530280
+    second: Restart_Normal_25
+  - first:
+      213: -7277468562625031008
+    second: Restart_Normal_26
+  - first:
+      213: 411814423781741075
+    second: Restart_Normal_27
+  - first:
+      213: 4266613109843187487
+    second: Restart_Normal_28
+  - first:
+      213: -6750380064062141815
+    second: Restart_Normal_29
+  - first:
+      213: -5900644232103661746
+    second: Restart_Normal_30
+  - first:
+      213: 81361197345627025
+    second: Restart_Normal_31
+  - first:
+      213: -6893950932487235522
+    second: Restart_Normal_32
+  - first:
+      213: -4390373025509172751
+    second: Restart_Normal_33
+  - first:
+      213: -4863369092658827068
+    second: Restart_Normal_34
+  - first:
+      213: 1691821919088298702
+    second: Restart_Normal_35
+  - first:
+      213: 395182641394205873
+    second: Restart_Normal_36
+  - first:
+      213: -1846389223426359485
+    second: Restart_Normal_37
+  - first:
+      213: -3823620599574790271
+    second: Restart_Normal_38
+  - first:
+      213: -3518658584614013694
+    second: Restart_Normal_39
+  - first:
+      213: 7110687517082370932
+    second: Restart_Normal_40
+  - first:
+      213: 1395538338302668989
+    second: Restart_Normal_41
+  - first:
+      213: -4522233052653298129
+    second: Restart_Normal_42
+  - first:
+      213: 5694254846346180580
+    second: Restart_Normal_43
+  - first:
+      213: -7064349897618492926
+    second: Restart_Normal_44
+  - first:
+      213: -7151317368613331031
+    second: Restart_Normal_45
+  - first:
+      213: 3589181036430558886
+    second: Restart_Normal_46
+  - first:
+      213: 1516535707574935365
+    second: Restart_Normal_47
+  - first:
+      213: -5858524218555297020
+    second: Restart_Normal_48
+  - first:
+      213: -6244845103344470926
+    second: Restart_Normal_49
+  - first:
+      213: -5970151818612433087
+    second: Restart_Normal_50
+  - first:
+      213: 8125776708644492903
+    second: Restart_Normal_51
+  - first:
+      213: 4721044084095765836
+    second: Restart_Normal_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Restart_Normal_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 2092
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519291b40757fbfa0800000000000000
+      internalID: -5782774271363700459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 396
+        width: 6
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f33985c746464d0800000000000000
+      internalID: -3142276154772996284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267f7dd52b5036470800000000000000
+      internalID: 8386553194730747746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 73
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e6c7d2eb8816d10800000000000000
+      internalID: 2117123650229136954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 95
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84be128456965dcf0800000000000000
+      internalID: -228160322389546168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 79
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca30a83bd71a6b5a0800000000000000
+      internalID: -6505835050434952276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 80
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad2b89661586c030800000000000000
+      internalID: 3514642890515754403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 71
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cf1727e241187a0800000000000000
+      internalID: -6376793407658787727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 79
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c89cd3372b5215d0800000000000000
+      internalID: -3093309770118162238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 77
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05189455a8a02bd0800000000000000
+      internalID: -2656938352106269428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 83
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce7dcc7183373a0800000000000000
+      internalID: -6668924948333466587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 65
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8cce1d5d4aaadd0800000000000000
+      internalID: -2473983807029720841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_12
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 73
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccb6905db3326970800000000000000
+      internalID: 8746610314500816067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 75
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ada32c0156daf420800000000000000
+      internalID: 2664677773127429542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 65
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd80fe1094f865960800000000000000
+      internalID: 7590411765707376863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 32
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6f754a49d63d120800000000000000
+      internalID: 2437412308517385901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 47
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741d02e5a07895170800000000000000
+      internalID: 8167707877811736903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 39
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f085d98e91f78a80800000000000000
+      internalID: -8464531311399960336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_18
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 39
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bd30c71f7b27450800000000000000
+      internalID: 6085128294326590245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_19
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 45
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89570452757b4ea0800000000000000
+      internalID: -5887482953960302197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_20
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eb8dacf5f7c0c20800000000000000
+      internalID: 3174051886791179935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_21
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 50
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14b70b4a02f8be80800000000000000
+      internalID: -8162508198586633188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_22
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 33
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265a2b7dec6f78c80800000000000000
+      internalID: -8320410418301196958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_23
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 31
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeb7a7060aa1a540800000000000000
+      internalID: 5017478402742402732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_24
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 29
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2580c7378c84950800000000000000
+      internalID: 6433612466026468012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_25
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d46ad1592128e7d0800000000000000
+      internalID: -2889022699607530280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_26
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 17
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a499a466ec310b90800000000000000
+      internalID: -7277468562625031008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_27
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 21
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31294ea590f07b500800000000000000
+      internalID: 411814423781741075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_28
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 19
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f175a36940e063b30800000000000000
+      internalID: 4266613109843187487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_29
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a82b6c815d152a0800000000000000
+      internalID: -6750380064062141815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_30
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 13
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fe0877553bc1ea0800000000000000
+      internalID: -5900644232103661746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_31
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 19
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b5942f39d012100800000000000000
+      internalID: 81361197345627025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_32
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 17
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3810221724c350a0800000000000000
+      internalID: -6893950932487235522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_33
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 15
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f991179ef24213c0800000000000000
+      internalID: -4390373025509172751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_34
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0f474d397d18cb0800000000000000
+      internalID: -4863369092658827068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_35
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 13
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca4a7e521f8a7710800000000000000
+      internalID: 1691821919088298702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_36
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 25
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4c3b1c488fb7500800000000000000
+      internalID: 395182641394205873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_37
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fff8ca8ce4066e0800000000000000
+      internalID: -1846389223426359485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_38
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 17
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f7a76b255cfeac0800000000000000
+      internalID: -3823620599574790271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_39
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f332f8a63b2fc0800000000000000
+      internalID: -3518658584614013694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 15
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473cf7c6f9c3ea260800000000000000
+      internalID: 7110687517082370932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_41
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 15
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db038fc89b2fd5310800000000000000
+      internalID: 1395538338302668989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_42
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ed1199ffccd31c0800000000000000
+      internalID: -4522233052653298129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_43
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7b2010d9e060f40800000000000000
+      internalID: 5694254846346180580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_44
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 17
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202f167523366fd90800000000000000
+      internalID: -7064349897618492926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_45
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 15
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af98b71eba61cc90800000000000000
+      internalID: -7151317368613331031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_46
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 13
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a60307e2255fc130800000000000000
+      internalID: 3589181036430558886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_47
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 19
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f133be031db0510800000000000000
+      internalID: 1516535707574935365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_48
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 17
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4031df4534752bea0800000000000000
+      internalID: -5858524218555297020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_49
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 15
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274b0d1177ad559a0800000000000000
+      internalID: -6244845103344470926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_50
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 17
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f147c5d82c52da0800000000000000
+      internalID: -5970151818612433087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_51
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 25
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766d5e24dde84c070800000000000000
+      internalID: 8125776708644492903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Normal_52
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 18
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dcc71d494848140800000000000000
+      internalID: 4721044084095765836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Restart_Normal_0: -5782774271363700459
+      Restart_Normal_1: -3142276154772996284
+      Restart_Normal_10: -6668924948333466587
+      Restart_Normal_11: -2473983807029720841
+      Restart_Normal_12: 8746610314500816067
+      Restart_Normal_13: 2664677773127429542
+      Restart_Normal_14: 7590411765707376863
+      Restart_Normal_15: 2437412308517385901
+      Restart_Normal_16: 8167707877811736903
+      Restart_Normal_17: -8464531311399960336
+      Restart_Normal_18: 6085128294326590245
+      Restart_Normal_19: -5887482953960302197
+      Restart_Normal_2: 8386553194730747746
+      Restart_Normal_20: 3174051886791179935
+      Restart_Normal_21: -8162508198586633188
+      Restart_Normal_22: -8320410418301196958
+      Restart_Normal_23: 5017478402742402732
+      Restart_Normal_24: 6433612466026468012
+      Restart_Normal_25: -2889022699607530280
+      Restart_Normal_26: -7277468562625031008
+      Restart_Normal_27: 411814423781741075
+      Restart_Normal_28: 4266613109843187487
+      Restart_Normal_29: -6750380064062141815
+      Restart_Normal_3: 2117123650229136954
+      Restart_Normal_30: -5900644232103661746
+      Restart_Normal_31: 81361197345627025
+      Restart_Normal_32: -6893950932487235522
+      Restart_Normal_33: -4390373025509172751
+      Restart_Normal_34: -4863369092658827068
+      Restart_Normal_35: 1691821919088298702
+      Restart_Normal_36: 395182641394205873
+      Restart_Normal_37: -1846389223426359485
+      Restart_Normal_38: -3823620599574790271
+      Restart_Normal_39: -3518658584614013694
+      Restart_Normal_4: -228160322389546168
+      Restart_Normal_40: 7110687517082370932
+      Restart_Normal_41: 1395538338302668989
+      Restart_Normal_42: -4522233052653298129
+      Restart_Normal_43: 5694254846346180580
+      Restart_Normal_44: -7064349897618492926
+      Restart_Normal_45: -7151317368613331031
+      Restart_Normal_46: 3589181036430558886
+      Restart_Normal_47: 1516535707574935365
+      Restart_Normal_48: -5858524218555297020
+      Restart_Normal_49: -6244845103344470926
+      Restart_Normal_5: -6505835050434952276
+      Restart_Normal_50: -5970151818612433087
+      Restart_Normal_51: 8125776708644492903
+      Restart_Normal_52: 4721044084095765836
+      Restart_Normal_6: 3514642890515754403
+      Restart_Normal_7: -6376793407658787727
+      Restart_Normal_8: -3093309770118162238
+      Restart_Normal_9: -2656938352106269428
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
