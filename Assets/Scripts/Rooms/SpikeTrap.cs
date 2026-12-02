@@ -18,8 +18,25 @@ public class SpikeTrap : MonoBehaviour
     [SerializeField]
     private bool trapActive = true;
 
+    [Header("Animation")]
+    [SerializeField]
+    private Animator animator;
+
+    [SerializeField]
+    private string extendedBoolName = "IsExtended";
+
     private Coroutine damageRoutine;
     private Health playerHealth;
+
+    private void Awake()
+    {
+        if (animator == null)
+        {
+            animator = GetComponent<Animator>();
+        }
+
+        SetExtendedVisual(false);
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -36,14 +53,17 @@ public class SpikeTrap : MonoBehaviour
             return;
         }
 
-        playerHealth =
+        Health targetHealth =
             player.GetComponent<Health>();
 
-        if (playerHealth == null ||
-            !playerHealth.IsAlive)
+        if (targetHealth == null ||
+            !targetHealth.IsAlive)
         {
             return;
         }
+
+        playerHealth = targetHealth;
+        SetExtendedVisual(true);
 
         if (damageRoutine == null)
         {
@@ -92,6 +112,8 @@ public class SpikeTrap : MonoBehaviour
         }
 
         damageRoutine = null;
+        playerHealth = null;
+        SetExtendedVisual(false);
     }
 
     private void StopDamage()
@@ -103,6 +125,17 @@ public class SpikeTrap : MonoBehaviour
         }
 
         playerHealth = null;
+        SetExtendedVisual(false);
+    }
+
+    private void SetExtendedVisual(bool extended)
+    {
+        if (animator == null || string.IsNullOrEmpty(extendedBoolName))
+        {
+            return;
+        }
+
+        animator.SetBool(extendedBoolName, extended);
     }
 
     public void SetTrapActive(bool active)
