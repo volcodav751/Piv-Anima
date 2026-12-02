@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8726171678705360986}
   - component: {fileID: 8301713829660532466}
   - component: {fileID: 6252802467758165061}
+  - component: {fileID: 7015923419644883648}
   m_Layer: 8
   m_Name: EnemyBullet
   m_TagString: Untagged
@@ -84,8 +85,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 7b2fdf678747e5742b0cc60e37538e52, type: 3}
-  m_Color: {r: 1, g: 0.85, b: 0.2, a: 1}
+  m_Sprite: {fileID: 510193662188978040, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -170,3 +171,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b7d1d4838e7bfd4cbaf5002271b8a99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Combat.Projectile
+--- !u!114 &7015923419644883648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7549737893049115009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cda512cd90e4af1806b673a9add8b61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WizardVfxLoop
+  framesPerSecond: 12
+  spriteFrames:
+  - {fileID: 510193662188978040, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: 800209041506693064, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: 8115840766114492039, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: -5810446570303631948, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: -5801004538690543641, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: -4922670811091276998, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: 6992930788053537119, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  - {fileID: -8517825951783829877, guid: 08ce45f08c891ca43aada5c564fdfa46, type: 3}
+  laserFrames: []

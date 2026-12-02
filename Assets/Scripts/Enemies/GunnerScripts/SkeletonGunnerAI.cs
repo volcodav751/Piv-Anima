@@ -1,4 +1,3 @@
-using System.Collections;
 using Game.Combat;
 using UnityEngine;
 
@@ -28,6 +27,7 @@ namespace Game.Enemies
         [SerializeField] private Transform aimPivot;
         [SerializeField] private SpriteRenderer bodyRenderer;
         [SerializeField] private SpriteRenderer gunRenderer;
+        [SerializeField] private Animator bodyAnimator;
 
         [Header("Target")]
         [SerializeField] private Transform target;
@@ -53,8 +53,10 @@ namespace Game.Enemies
         private const float PatrolWaitMin = 1f;
         private const float PatrolWaitMax = 2.5f;
 
-        private const float DeathDuration = 0.4f;
-        private const float DeathSpinSpeed = 720f;
+        private const float DeathDuration = 1.25f;
+
+        private static readonly int DieHash = Animator.StringToHash("Die");
+        private static readonly int IsDeadHash = Animator.StringToHash("IsDead");
 
         private const int RetreatHitBufferSize = 16;
 
@@ -100,7 +102,17 @@ namespace Game.Enemies
             health = GetComponent<Health>();
             pathfinder = GetComponent<EnemyPathfinder2D>();
 
-            colliders = GetComponentsInChildren<Collider2D>();
+            colliders = GetComponentsInChildren<Collider2D>(true);
+
+            if (bodyAnimator == null && bodyRenderer != null)
+            {
+                bodyAnimator = bodyRenderer.GetComponent<Animator>();
+            }
+
+            if (bodyAnimator == null)
+            {
+                bodyAnimator = GetComponentInChildren<Animator>(true);
+            }
 
             if (weapon == null)
             {
@@ -712,6 +724,11 @@ namespace Game.Enemies
 
         private void OnDied()
         {
+            if (currentState == State.Dead)
+            {
+                return;
+            }
+
             currentState = State.Dead;
 
             if (weapon != null)
@@ -731,36 +748,19 @@ namespace Game.Enemies
                 }
             }
 
-            StartCoroutine(DeathRoutine());
-        }
-
-        private IEnumerator DeathRoutine()
-        {
-            Vector3 startScale = transform.localScale;
-
-            float elapsedTime = 0f;
-
-            while (elapsedTime < DeathDuration)
+            if (gunRenderer != null && gunRenderer != bodyRenderer)
             {
-                elapsedTime += Time.deltaTime;
-
-                float progress = Mathf.Clamp01(
-                    elapsedTime / DeathDuration
-                );
-
-                transform.localScale =
-                    startScale * (1f - progress);
-
-                transform.Rotate(
-                    0f,
-                    0f,
-                    DeathSpinSpeed * Time.deltaTime
-                );
-
-                yield return null;
+                gunRenderer.enabled = false;
             }
 
-            Destroy(gameObject);
+            if (bodyAnimator != null &&
+                bodyAnimator.runtimeAnimatorController != null)
+            {
+                bodyAnimator.SetBool(IsDeadHash, true);
+                bodyAnimator.SetTrigger(DieHash);
+            }
+
+            Destroy(gameObject, DeathDuration);
         }
 
 #if UNITY_EDITOR
