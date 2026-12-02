@@ -1,0 +1,1081 @@
+fileFormatVersion: 2
+guid: 45033435370f2354693f42b1a0f2066f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7177167489024487447
+    second: Restart_Hover_0
+  - first:
+      213: 5659740437905636067
+    second: Restart_Hover_1
+  - first:
+      213: -4665614464136429989
+    second: Restart_Hover_2
+  - first:
+      213: 1713455640803854879
+    second: Restart_Hover_3
+  - first:
+      213: 3407676388660829578
+    second: Restart_Hover_4
+  - first:
+      213: 3708665097481297261
+    second: Restart_Hover_5
+  - first:
+      213: -6390523764939022560
+    second: Restart_Hover_6
+  - first:
+      213: -8641872102473297363
+    second: Restart_Hover_7
+  - first:
+      213: 2886968822697141955
+    second: Restart_Hover_8
+  - first:
+      213: -5854869208177128903
+    second: Restart_Hover_9
+  - first:
+      213: -4477423233424908562
+    second: Restart_Hover_10
+  - first:
+      213: -2270337050894053886
+    second: Restart_Hover_11
+  - first:
+      213: 3303741465948237023
+    second: Restart_Hover_12
+  - first:
+      213: 1666214199802289715
+    second: Restart_Hover_13
+  - first:
+      213: -987529560366182161
+    second: Restart_Hover_14
+  - first:
+      213: -8476162059562639514
+    second: Restart_Hover_15
+  - first:
+      213: -3798361291473139871
+    second: Restart_Hover_16
+  - first:
+      213: 5397218157969018064
+    second: Restart_Hover_17
+  - first:
+      213: -6581839713484501884
+    second: Restart_Hover_18
+  - first:
+      213: 220786784708111750
+    second: Restart_Hover_19
+  - first:
+      213: -4851636493847302676
+    second: Restart_Hover_20
+  - first:
+      213: -2730396068981208459
+    second: Restart_Hover_21
+  - first:
+      213: -7312986847985795553
+    second: Restart_Hover_22
+  - first:
+      213: 7004898050958514695
+    second: Restart_Hover_23
+  - first:
+      213: 2045257501624980238
+    second: Restart_Hover_24
+  - first:
+      213: -5789179910702460491
+    second: Restart_Hover_25
+  - first:
+      213: 361519114649613870
+    second: Restart_Hover_26
+  - first:
+      213: -6156736355549005050
+    second: Restart_Hover_27
+  - first:
+      213: -7745709183907466095
+    second: Restart_Hover_28
+  - first:
+      213: -8735074867673705123
+    second: Restart_Hover_29
+  - first:
+      213: 6435834916016975448
+    second: Restart_Hover_30
+  - first:
+      213: -8176253039213314390
+    second: Restart_Hover_31
+  - first:
+      213: -1093714779443920738
+    second: Restart_Hover_32
+  - first:
+      213: 3266768493674472663
+    second: Restart_Hover_33
+  - first:
+      213: 2575500906018991669
+    second: Restart_Hover_34
+  - first:
+      213: 4482899907374536270
+    second: Restart_Hover_35
+  - first:
+      213: -2063900747123014353
+    second: Restart_Hover_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Restart_Hover_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2155
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef863be134956c90800000000000000
+      internalID: -7177167489024487447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 13
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea774211ff6b8e40800000000000000
+      internalID: 5659740437905636067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 17
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e39364d58604fb0800000000000000
+      internalID: -4665614464136429989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 17
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ac088b3da67c710800000000000000
+      internalID: 1713455640803854879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 31
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d5d9fee9f7a4f20800000000000000
+      internalID: 3407676388660829578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 31
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d134eb143d77330800000000000000
+      internalID: 3708665097481297261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f1e168e7c4057a0800000000000000
+      internalID: -6390523764939022560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_7
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 79
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2298b10c17e11880800000000000000
+      internalID: -8641872102473297363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_8
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 17
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6ad7239d2901820800000000000000
+      internalID: 2886968822697141955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_9
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 85
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93aca30c9735fbea0800000000000000
+      internalID: -5854869208177128903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_10
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 17
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee90a6aa4ffcd1c0800000000000000
+      internalID: -4477423233424908562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_11
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 35
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e4d012b742e70e0800000000000000
+      internalID: -2270337050894053886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_12
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdca29bfb5f39dd20800000000000000
+      internalID: 3303741465948237023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_13
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e5dea9cf49f1710800000000000000
+      internalID: 1666214199802289715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_14
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 41
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe01d25d8179b42f0800000000000000
+      internalID: -987529560366182161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_15
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 95
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f1025f38f9e5a80800000000000000
+      internalID: -8476162059562639514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_16
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 69
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167462da782894bc0800000000000000
+      internalID: -3798361291473139871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_17
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc0809a155c6ea40800000000000000
+      internalID: 5397218157969018064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_18
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 97
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c823517ab98a4a0800000000000000
+      internalID: -6581839713484501884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_19
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 17
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68da0a13964601300800000000000000
+      internalID: 220786784708111750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_20
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cede8ec50568bacb0800000000000000
+      internalID: -4851636493847302676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_21
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 45
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a8044dd3fab1ad0800000000000000
+      internalID: -2730396068981208459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_22
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 45
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ef3b6253d038a90800000000000000
+      internalID: -7312986847985795553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_23
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 64
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a553fe9a5663160800000000000000
+      internalID: 7004898050958514695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_24
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 49
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e035f8a8cd6326c10800000000000000
+      internalID: 2045257501624980238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_25
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 29
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b190c92b83b8afa0800000000000000
+      internalID: -5789179910702460491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_26
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 25
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26343828bf540500800000000000000
+      internalID: 361519114649613870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_27
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 49
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bb4c787e0ee8aa0800000000000000
+      internalID: -6156736355549005050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_28
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 53
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194f6b72986b18490800000000000000
+      internalID: -7745709183907466095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_29
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 7
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55ddd130b7c6c680800000000000000
+      internalID: -8735074867673705123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_30
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 13
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e6f32f1cda05950800000000000000
+      internalID: 6435834916016975448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_31
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 0
+        width: 44
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae7bf33e2d188e80800000000000000
+      internalID: -8176253039213314390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_32
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 5
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9086ade33852d0f0800000000000000
+      internalID: -1093714779443920738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_33
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 31
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4a7ec03a4e55d20800000000000000
+      internalID: 3266768493674472663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_34
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 25
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e65fdad640eb320800000000000000
+      internalID: 2575500906018991669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_35
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 19
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46d0bed6b5763e30800000000000000
+      internalID: 4482899907374536270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart_Hover_36
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 15
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25c11c943d8b53e0800000000000000
+      internalID: -2063900747123014353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Restart_Hover_0: -7177167489024487447
+      Restart_Hover_1: 5659740437905636067
+      Restart_Hover_10: -4477423233424908562
+      Restart_Hover_11: -2270337050894053886
+      Restart_Hover_12: 3303741465948237023
+      Restart_Hover_13: 1666214199802289715
+      Restart_Hover_14: -987529560366182161
+      Restart_Hover_15: -8476162059562639514
+      Restart_Hover_16: -3798361291473139871
+      Restart_Hover_17: 5397218157969018064
+      Restart_Hover_18: -6581839713484501884
+      Restart_Hover_19: 220786784708111750
+      Restart_Hover_2: -4665614464136429989
+      Restart_Hover_20: -4851636493847302676
+      Restart_Hover_21: -2730396068981208459
+      Restart_Hover_22: -7312986847985795553
+      Restart_Hover_23: 7004898050958514695
+      Restart_Hover_24: 2045257501624980238
+      Restart_Hover_25: -5789179910702460491
+      Restart_Hover_26: 361519114649613870
+      Restart_Hover_27: -6156736355549005050
+      Restart_Hover_28: -7745709183907466095
+      Restart_Hover_29: -8735074867673705123
+      Restart_Hover_3: 1713455640803854879
+      Restart_Hover_30: 6435834916016975448
+      Restart_Hover_31: -8176253039213314390
+      Restart_Hover_32: -1093714779443920738
+      Restart_Hover_33: 3266768493674472663
+      Restart_Hover_34: 2575500906018991669
+      Restart_Hover_35: 4482899907374536270
+      Restart_Hover_36: -2063900747123014353
+      Restart_Hover_4: 3407676388660829578
+      Restart_Hover_5: 3708665097481297261
+      Restart_Hover_6: -6390523764939022560
+      Restart_Hover_7: -8641872102473297363
+      Restart_Hover_8: 2886968822697141955
+      Restart_Hover_9: -5854869208177128903
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
