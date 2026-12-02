@@ -611,9 +611,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8266720329175738786, guid: ec3d7d5cdb6b4a24ca45f3ef9cf04906, type: 3}
+  m_Sprite: {fileID: 7029718470840092722, guid: 9f587d7a896b3ce4f803b4f26bdb6ac5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -847,7 +847,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1210059628, guid: e5e8a82155bbfa04b885509c117c2d29, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

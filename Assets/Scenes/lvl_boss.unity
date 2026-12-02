@@ -10969,9 +10969,9 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
-    y: 0.27592593
-    width: 0.27812502
-    height: 0.278125
+    y: 0
+    width: 1
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -13772,7 +13772,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3021774281559690822, guid: 7f315873bfefe2f4da29f62c992dcb9b, type: 3}
       propertyPath: maxHealth
-      value: 3
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 3391419686497484540, guid: 7f315873bfefe2f4da29f62c992dcb9b, type: 3}
       propertyPath: m_Name
@@ -13886,6 +13886,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 1210059628, guid: e5e8a82155bbfa04b885509c117c2d29, type: 3}
+    - target: {fileID: 6580239109255619528, guid: 7f315873bfefe2f4da29f62c992dcb9b, type: 3}
+      propertyPath: m_SortingOrder
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 7188847023504495051, guid: 7f315873bfefe2f4da29f62c992dcb9b, type: 3}
       propertyPath: player
       value: 
@@ -20438,7 +20442,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 4
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2460113907934064830, guid: a8820f007a0c07d4b9dc49cdeefe3081, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
