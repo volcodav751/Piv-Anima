@@ -1,4 +1,4 @@
-using System.Collections;
+
 using System.Collections.Generic;
 using Game.Combat;
 using UnityEngine;
@@ -27,6 +27,16 @@ namespace Game.Enemies.Thrower
         [SerializeField]
         private LayerMask damageMask;
 
+        [Header("Fade Settings")]
+        [SerializeField, Min(0f)]
+        private float fadeDuration = 1f;
+
+        private SpriteRenderer[] renderers;
+        private Color[] originalColors;
+
+        private float startTime;
+        private float nextDamageTime;
+
         private void Awake()
         {
             if (areaRenderer == null)
@@ -36,34 +46,78 @@ namespace Game.Enemies.Thrower
             }
 
             UpdateVisualSize();
+
+            renderers =
+                GetComponentsInChildren<SpriteRenderer>(true);
+
+            originalColors =
+                new Color[renderers.Length];
+
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                originalColors[i] =
+                    renderers[i].color;
+            }
         }
 
         private void Start()
         {
-            StartCoroutine(
-                FireRoutine()
-            );
+            startTime = Time.time;
+
+            DealDamage();
+
+            nextDamageTime =
+                Time.time + damageInterval;
         }
 
-        private IEnumerator FireRoutine()
+        private void Update()
         {
-            float elapsedTime = 0f;
+            float elapsedTime =
+                Time.time - startTime;
 
-            while (elapsedTime <
-                   duration)
+            if (elapsedTime >= duration)
+            {
+                Destroy(gameObject);
+                return;
+            }
+
+            if (Time.time >= nextDamageTime)
             {
                 DealDamage();
 
-                yield return
-                    new WaitForSeconds(
-                        damageInterval
-                    );
-
-                elapsedTime +=
-                    damageInterval;
+                nextDamageTime =
+                    Time.time + damageInterval;
             }
 
-            Destroy(gameObject);
+            float actualFadeDuration =
+                Mathf.Min(fadeDuration, duration);
+
+            if (actualFadeDuration <= 0f)
+            {
+                return;
+            }
+
+            float fadeStartTime =
+                duration - actualFadeDuration;
+
+            if (elapsedTime >= fadeStartTime)
+            {
+                float progress =
+                    Mathf.Clamp01(
+                        (elapsedTime - fadeStartTime)
+                        / actualFadeDuration
+                    );
+
+                for (int i = 0; i < renderers.Length; i++)
+                {
+                    Color color =
+                        originalColors[i];
+
+                    color.a *= 1f - progress;
+
+                    renderers[i].color = color;
+                }
+            }
         }
 
         private void DealDamage()
@@ -75,28 +129,23 @@ namespace Game.Enemies.Thrower
                     damageMask
                 );
 
-            HashSet<GameObject>
-                damagedObjects =
-                    new HashSet<GameObject>();
+            HashSet<GameObject> damagedObjects =
+                new HashSet<GameObject>();
 
-            foreach (Collider2D hit
-                     in hits)
+            foreach (Collider2D hit in hits)
             {
                 GameObject root =
                     hit.attachedRigidbody != null
-                        ? hit.attachedRigidbody
-                            .gameObject
+                        ? hit.attachedRigidbody.gameObject
                         : hit.gameObject;
 
-                if (!damagedObjects.Add(
-                    root))
+                if (!damagedObjects.Add(root))
                 {
                     continue;
                 }
 
                 IDamageable damageable =
-                    hit.GetComponentInParent<
-                        IDamageable>();
+                    hit.GetComponentInParent<IDamageable>();
 
                 if (damageable == null ||
                     !damageable.IsAlive)
@@ -131,15 +180,12 @@ namespace Game.Enemies.Thrower
                 return;
             }
 
-            float diameter =
-                radius * 2f;
+            float diameter = radius * 2f;
 
             transform.localScale =
                 new Vector3(
-                    diameter /
-                    spriteSize.x,
-                    diameter /
-                    spriteSize.y,
+                    diameter / spriteSize.x,
+                    diameter / spriteSize.y,
                     1f
                 );
         }
@@ -160,6 +206,8 @@ namespace Game.Enemies.Thrower
 
         private void OnDrawGizmosSelected()
         {
+            Gizmos.color = Color.yellow;
+
             Gizmos.DrawWireSphere(
                 transform.position,
                 radius

@@ -173,6 +173,10 @@ MonoBehaviour:
   throwPoint: {fileID: 8415383988860324670}
   target: {fileID: 0}
   playerTag: Player
+  bodyAnimator: {fileID: 8783365990583022776}
+  throwReleaseDelay: 0.25
+  throwAnimationDuration: 0.5
+  deathAnimationDuration: 1.25
 --- !u!1 &6257818502393400458
 GameObject:
   m_ObjectHideFlags: 0
@@ -214,6 +218,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3802196118777338622}
   - component: {fileID: 5340949995860380773}
+  - component: {fileID: 8783365990583022776}
   m_Layer: 12
   m_Name: Body
   m_TagString: Untagged
@@ -231,7 +236,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
+  m_LocalScale: {x: 8, y: 8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8424420524485588847}
@@ -285,8 +290,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 7b2fdf678747e5742b0cc60e37538e52, type: 3}
-  m_Color: {r: 0.6792453, g: 0.28770787, b: 0, a: 1}
+  m_Sprite: {fileID: 3959849327687027394, guid: cbeb4046cc94e9e45bf2866b789ce8e8, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -296,3 +301,25 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &8783365990583022776
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7795882927816769376}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 21193e316ec15b64c8a1845b4402f902, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

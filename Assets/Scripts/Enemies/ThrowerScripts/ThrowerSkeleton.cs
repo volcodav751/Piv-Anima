@@ -1,3 +1,4 @@
+
 using System.Collections;
 using Game.Combat;
 using Game.Enemies;
@@ -27,8 +28,29 @@ namespace Game.Enemies.Thrower
         [SerializeField]
         private string playerTag = "Player";
 
-        private const float DeathDuration = 0.4f;
-        private const float DeathSpinSpeed = 720f;
+        [Header("Animation")]
+        [SerializeField]
+        private Animator bodyAnimator;
+
+        [SerializeField, Min(0f)]
+        private float throwReleaseDelay = 0.25f;
+
+        [SerializeField, Min(0.01f)]
+        private float throwAnimationDuration = 0.5f;
+
+        [SerializeField, Min(0.01f)]
+        private float deathAnimationDuration = 1.25f;
+
+        private static readonly int StateHash =
+            Animator.StringToHash("State");
+
+        private enum AnimationState
+        {
+            Idle = 0,
+            Run = 1,
+            Throw = 2,
+            Death = 3
+        }
 
         private Rigidbody2D rb;
         private Health health;
@@ -38,18 +60,17 @@ namespace Game.Enemies.Thrower
         private IDamageable targetHealth;
 
         private float nextThrowTime;
+
         private bool isDead;
+        private bool isThrowing;
+
+        private Coroutine throwRoutine;
 
         private void Awake()
         {
-            rb =
-                GetComponent<Rigidbody2D>();
-
-            health =
-                GetComponent<Health>();
-
-            pathfinder =
-                GetComponent<EnemyPathfinder2D>();
+            rb = GetComponent<Rigidbody2D>();
+            health = GetComponent<Health>();
+            pathfinder = GetComponent<EnemyPathfinder2D>();
 
             colliders =
                 GetComponentsInChildren<Collider2D>();
@@ -58,6 +79,13 @@ namespace Game.Enemies.Thrower
             {
                 bodyRenderer =
                     GetComponentInChildren<SpriteRenderer>();
+            }
+
+            if (bodyAnimator == null &&
+                bodyRenderer != null)
+            {
+                bodyAnimator =
+                    bodyRenderer.GetComponent<Animator>();
             }
 
             if (data == null)
@@ -71,9 +99,7 @@ namespace Game.Enemies.Thrower
                 return;
             }
 
-            health.SetMaxHealth(
-                data.maxHealth
-            );
+            health.SetMaxHealth(data.maxHealth);
         }
 
         private void OnEnable()
@@ -90,11 +116,21 @@ namespace Game.Enemies.Thrower
             {
                 health.Died -= OnDied;
             }
+
+            if (throwRoutine != null)
+            {
+                StopCoroutine(throwRoutine);
+                throwRoutine = null;
+            }
+
+            isThrowing = false;
         }
 
         private void Start()
         {
             FindTarget();
+
+            SetAnimation(AnimationState.Idle);
         }
 
         private void FixedUpdate()
@@ -104,29 +140,32 @@ namespace Game.Enemies.Thrower
                 return;
             }
 
+            if (isThrowing)
+            {
+                rb.linearVelocity = Vector2.zero;
+                return;
+            }
+
             if (!HasValidTarget())
             {
                 FindTarget();
 
-                rb.linearVelocity =
-                    Vector2.zero;
+                rb.linearVelocity = Vector2.zero;
 
+                SetAnimation(AnimationState.Idle);
                 return;
             }
 
             Vector2 toTarget =
-                (Vector2)target.position -
-                rb.position;
+                (Vector2)target.position - rb.position;
 
-            float distance =
-                toTarget.magnitude;
+            float distance = toTarget.magnitude;
 
-            if (distance >
-                data.detectionRadius)
+            if (distance > data.detectionRadius)
             {
-                rb.linearVelocity =
-                    Vector2.zero;
+                rb.linearVelocity = Vector2.zero;
 
+                SetAnimation(AnimationState.Idle);
                 return;
             }
 
@@ -134,26 +173,28 @@ namespace Game.Enemies.Thrower
 
             TryThrowMolotov(distance);
 
-            if (distance <
-                data.retreatDistance)
+            if (isThrowing)
             {
-                MoveAwayFromTarget(
-                    toTarget
-                );
+                return;
+            }
+
+            if (distance < data.retreatDistance)
+            {
+                MoveAwayFromTarget(toTarget);
 
                 return;
             }
 
-            if (distance >
-                data.preferredDistance)
+            if (distance > data.preferredDistance)
             {
                 MoveTowardsTarget();
 
                 return;
             }
 
-            rb.linearVelocity =
-                Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
+
+            SetAnimation(AnimationState.Idle);
         }
 
         private void MoveTowardsTarget()
@@ -172,32 +213,35 @@ namespace Game.Enemies.Thrower
             }
 
             rb.linearVelocity =
-                direction *
-                data.moveSpeed;
+                direction * data.moveSpeed;
+
+            SetAnimation(AnimationState.Run);
         }
 
-        private void MoveAwayFromTarget(
-            Vector2 toTarget)
+        private void MoveAwayFromTarget(Vector2 toTarget)
         {
             Vector2 direction =
                 -toTarget.normalized;
 
             rb.linearVelocity =
-                direction *
-                data.moveSpeed;
+                direction * data.moveSpeed;
+
+            SetAnimation(AnimationState.Run);
         }
 
-        private void TryThrowMolotov(
-            float distance)
+        private void TryThrowMolotov(float distance)
         {
-            if (distance >
-                data.throwRange)
+            if (isDead || isThrowing)
             {
                 return;
             }
 
-            if (Time.time <
-                nextThrowTime)
+            if (distance > data.throwRange)
+            {
+                return;
+            }
+
+            if (Time.time < nextThrowTime)
             {
                 return;
             }
@@ -212,38 +256,81 @@ namespace Game.Enemies.Thrower
                 return;
             }
 
-            if (target == null)
+            if (!HasValidTarget())
             {
                 return;
             }
 
-            Vector3 spawnPosition =
-                throwPoint != null
-                    ? throwPoint.position
-                    : transform.position;
+            throwRoutine =
+                StartCoroutine(ThrowRoutine());
+        }
 
-            MolotovProjectile molotov =
-                Instantiate(
-                    data.molotovPrefab,
-                    spawnPosition,
-                    Quaternion.identity
-                );
-
-            molotov.Launch(
-                target.position
-            );
+        private IEnumerator ThrowRoutine()
+        {
+            isThrowing = true;
 
             nextThrowTime =
-                Time.time +
-                data.throwCooldown;
+                Time.time + data.throwCooldown;
+
+            rb.linearVelocity = Vector2.zero;
+
+            SetAnimation(AnimationState.Throw);
+
+            float releaseDelay = Mathf.Clamp(
+                throwReleaseDelay,
+                0f,
+                throwAnimationDuration
+            );
+
+            yield return new WaitForSeconds(releaseDelay);
+
+            if (!isDead && HasValidTarget())
+            {
+                UpdateFacing(
+                    (Vector2)target.position - rb.position
+                );
+
+                Vector3 spawnPosition =
+                    throwPoint != null
+                        ? throwPoint.position
+                        : transform.position;
+
+                MolotovProjectile molotov =
+                    Instantiate(
+                        data.molotovPrefab,
+                        spawnPosition,
+                        Quaternion.identity
+                    );
+
+                molotov.Launch(target.position);
+            }
+
+            float remainingTime =
+                throwAnimationDuration - releaseDelay;
+
+            if (remainingTime > 0f)
+            {
+                yield return new WaitForSeconds(remainingTime);
+            }
+
+            isThrowing = false;
+            throwRoutine = null;
+
+            nextThrowTime = Mathf.Max(
+                nextThrowTime,
+                Time.time + 0.1f
+            );
+
+            if (!isDead)
+            {
+                SetAnimation(AnimationState.Idle);
+            }
         }
 
         private void FindTarget()
         {
             GameObject player =
-                GameObject.FindGameObjectWithTag(
-                    playerTag
-                );
+                GameObject.FindGameObjectWithTag(playerTag);
 
             if (player == null)
             {
@@ -252,8 +339,7 @@ namespace Game.Enemies.Thrower
                 return;
             }
 
-            target =
-                player.transform;
+            target = player.transform;
 
             targetHealth =
                 player.GetComponentInParent<IDamageable>();
@@ -280,22 +366,36 @@ namespace Game.Enemies.Thrower
             return true;
         }
 
-        private void UpdateFacing(
-            Vector2 direction)
+        private void UpdateFacing(Vector2 direction)
         {
             if (bodyRenderer == null)
             {
                 return;
             }
 
-            if (Mathf.Abs(direction.x) <
-                0.01f)
+            if (Mathf.Abs(direction.x) < 0.01f)
             {
                 return;
             }
 
             bodyRenderer.flipX =
                 direction.x < 0f;
+        }
+
+        private void SetAnimation(AnimationState animationState)
+        {
+            if (bodyAnimator == null ||
+                bodyAnimator.runtimeAnimatorController == null)
+            {
+                return;
+            }
+
+            int newState = (int)animationState;
+
+            if (bodyAnimator.GetInteger(StateHash) != newState)
+            {
+                bodyAnimator.SetInteger(StateHash, newState);
+            }
         }
 
         private void OnDied()
@@ -306,62 +406,30 @@ namespace Game.Enemies.Thrower
             }
 
             isDead = true;
+            isThrowing = false;
 
-            rb.linearVelocity =
-                Vector2.zero;
+            if (throwRoutine != null)
+            {
+                StopCoroutine(throwRoutine);
+                throwRoutine = null;
+            }
 
-            rb.simulated =
-                false;
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
 
-            foreach (Collider2D collider
-                     in colliders)
+            rb.simulated = false;
+
+            foreach (Collider2D collider in colliders)
             {
                 if (collider != null)
                 {
-                    collider.enabled =
-                        false;
+                    collider.enabled = false;
                 }
             }
 
-            StartCoroutine(
-                DeathRoutine()
-            );
-        }
+            SetAnimation(AnimationState.Death);
 
-        private IEnumerator DeathRoutine()
-        {
-            Vector3 startScale =
-                transform.localScale;
-
-            float elapsedTime = 0f;
-
-            while (elapsedTime <
-                   DeathDuration)
-            {
-                elapsedTime +=
-                    Time.deltaTime;
-
-                float progress =
-                    Mathf.Clamp01(
-                        elapsedTime /
-                        DeathDuration
-                    );
-
-                transform.localScale =
-                    startScale *
-                    (1f - progress);
-
-                transform.Rotate(
-                    0f,
-                    0f,
-                    DeathSpinSpeed *
-                    Time.deltaTime
-                );
-
-                yield return null;
-            }
-
-            Destroy(gameObject);
+            Destroy(gameObject, deathAnimationDuration);
         }
 
         private void OnDrawGizmosSelected()
@@ -371,32 +439,28 @@ namespace Game.Enemies.Thrower
                 return;
             }
 
-            Gizmos.color =
-                Color.red;
+            Gizmos.color = Color.red;
 
             Gizmos.DrawWireSphere(
                 transform.position,
                 data.retreatDistance
             );
 
-            Gizmos.color =
-                Color.green;
+            Gizmos.color = Color.green;
 
             Gizmos.DrawWireSphere(
                 transform.position,
                 data.preferredDistance
             );
 
-            Gizmos.color =
-                Color.yellow;
+            Gizmos.color = Color.yellow;
 
             Gizmos.DrawWireSphere(
                 transform.position,
                 data.throwRange
             );
 
-            Gizmos.color =
-                Color.white;
+            Gizmos.color = Color.white;
 
             Gizmos.DrawWireSphere(
                 transform.position,

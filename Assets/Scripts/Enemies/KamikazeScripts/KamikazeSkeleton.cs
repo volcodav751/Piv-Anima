@@ -28,12 +28,26 @@ namespace Game.Enemies
         [SerializeField]
         private LayerMask hitMask;
 
-        [Header("Fuse")]
-        [SerializeField]
-        private Color fuseColor = Color.white;
+        [Header("Animation")]
+        [SerializeField] private Animator bodyAnimator;
 
-        private const float DeathDuration = 0.4f;
-        private const float DeathSpinSpeed = 720f;
+        [SerializeField, Min(0f)]
+        private float deathAnimationDuration = 1.25f;
+
+        [SerializeField, Min(0f)]
+        private float explosionAnimationDuration = 0.75f;
+
+        private static readonly int StateHash =
+            Animator.StringToHash("State");
+
+        private enum AnimationState
+        {
+            Idle,
+            Run,
+            Fuse,
+            Death,
+            Explosion
+        }
 
         private enum State
         {
@@ -65,6 +79,11 @@ namespace Game.Enemies
                     GetComponentInChildren<SpriteRenderer>();
             }
 
+            if (bodyAnimator == null)
+            {
+                bodyAnimator = GetComponentInChildren<Animator>();
+            }
+
             if (data == null)
             {
                 Debug.LogError(
@@ -77,6 +96,7 @@ namespace Game.Enemies
             }
 
             health.SetMaxHealth(data.maxHealth);
+            SetAnimation(AnimationState.Idle);
         }
 
         private void OnEnable()
@@ -109,13 +129,22 @@ namespace Game.Enemies
 
         private void FixedUpdate()
         {
-            if (state == State.Dead ||
-                state == State.Fuse ||
-                target == null)
+            if (state == State.Dead)
             {
-                rb.linearVelocity =
-                    Vector2.zero;
+                return;
+            }
 
+            if (state == State.Fuse)
+            {
+                rb.linearVelocity = Vector2.zero;
+                return;
+            }
+
+            if (target == null)
+            {
+                state = State.Idle;
+                rb.linearVelocity = Vector2.zero;
+                SetAnimation(AnimationState.Idle);
                 return;
             }
 
@@ -149,6 +178,10 @@ namespace Game.Enemies
                     direction *
                     data.moveSpeed;
 
+                SetAnimation(rb.linearVelocity.sqrMagnitude > 0.0025f
+                    ? AnimationState.Run
+                    : AnimationState.Idle);
+
                 if (bodyRenderer != null &&
                     Mathf.Abs(toTarget.x) > 0.01f)
                 {
@@ -163,56 +196,24 @@ namespace Game.Enemies
 
             rb.linearVelocity =
                 Vector2.zero;
+            SetAnimation(AnimationState.Idle);
         }
 
         private IEnumerator FuseRoutine()
         {
             state = State.Fuse;
+            rb.linearVelocity = Vector2.zero;
+            SetAnimation(AnimationState.Fuse);
 
-            rb.linearVelocity =
-                Vector2.zero;
-
-            Color baseColor =
-                bodyRenderer != null
-                    ? bodyRenderer.color
-                    : Color.white;
-
-            float elapsedTime = 0f;
-
-            while (elapsedTime < data.fuseTime)
+            if (data.fuseTime > 0f)
             {
-                if (state == State.Dead)
-                {
-                    yield break;
-                }
-
-                if (bodyRenderer != null)
-                {
-                    bool flash =
-                        Mathf.PingPong(
-                            elapsedTime * 20f,
-                            1f
-                        ) > 0.5f;
-
-                    bodyRenderer.color =
-                        flash
-                            ? fuseColor
-                            : baseColor;
-                }
-
-                elapsedTime +=
-                    Time.deltaTime;
-
-                yield return null;
+                yield return new WaitForSeconds(data.fuseTime);
             }
 
-            if (bodyRenderer != null)
+            if (state != State.Dead)
             {
-                bodyRenderer.color =
-                    baseColor;
+                Explode();
             }
-
-            Explode();
         }
 
         private void Explode()
@@ -303,7 +304,7 @@ namespace Game.Enemies
 
             health.Kill(gameObject);
 
-            StartDeath();
+            StartDeath(AnimationState.Explosion, explosionAnimationDuration);
         }
 
         private void Die()
@@ -324,10 +325,10 @@ namespace Game.Enemies
                 data.deathVfxPrefab
             );
 
-            StartDeath();
+            StartDeath(AnimationState.Death, deathAnimationDuration);
         }
 
-        private void StartDeath()
+        private void StartDeath(AnimationState animationState, float duration)
         {
             rb.linearVelocity =
                 Vector2.zero;
@@ -342,45 +343,8 @@ namespace Game.Enemies
                 }
             }
 
-            StartCoroutine(
-                DeathRoutine()
-            );
-        }
-
-        private IEnumerator DeathRoutine()
-        {
-            Vector3 startScale =
-                transform.localScale;
-
-            float elapsedTime = 0f;
-
-            while (elapsedTime <
-                   DeathDuration)
-            {
-                elapsedTime +=
-                    Time.deltaTime;
-
-                float progress =
-                    Mathf.Clamp01(
-                        elapsedTime /
-                        DeathDuration
-                    );
-
-                transform.localScale =
-                    startScale *
-                    (1f - progress);
-
-                transform.Rotate(
-                    0f,
-                    0f,
-                    DeathSpinSpeed *
-                    Time.deltaTime
-                );
-
-                yield return null;
-            }
-
-            Destroy(gameObject);
+            SetAnimation(animationState);
+            Destroy(gameObject, duration);
         }
 
         private void Spawn(
@@ -432,6 +396,22 @@ namespace Game.Enemies
                 transform.position,
                 data.explosionRadius
             );
+        }
+
+        private void SetAnimation(AnimationState animationState)
+        {
+            if (bodyAnimator == null ||
+                bodyAnimator.runtimeAnimatorController == null)
+            {
+                return;
+            }
+
+            int newState = (int)animationState;
+
+            if (bodyAnimator.GetInteger(StateHash) != newState)
+            {
+                bodyAnimator.SetInteger(StateHash, newState);
+            }
         }
     }
 }
